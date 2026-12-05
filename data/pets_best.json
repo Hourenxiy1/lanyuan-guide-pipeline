@@ -1,0 +1,3514 @@
+{
+  "version": "stage3-pets-best-v1",
+  "generatedAt": "2026-11-30T13:07:19.130Z",
+  "ruleMode": "3217420",
+  "petBaseline": {
+    "level": 100,
+    "primaryPotential": "SSS (level 9: 非比率属性×1.65, 暴击率+18.2%)",
+    "robustnessCheckPotential": "S (level 7: 非比率属性×1.40, 暴击率+12.0%)",
+    "skillSource": "3217420 原生满级 Lv.5 (petSkills.battle[].variants[0])",
+    "scopeRules": [
+      "自身与搭档/自身及X属性搭档：仅 slotIdx=0 主C佩戴时生效",
+      "自身外友方：仅 slotIdx=1/2 队友佩戴时对主C生效",
+      "友方全体/X属性友方/敌方Debuff：任意槽位佩戴均生效",
+      "全队共享印记池：任意槽位产印记均并入全队初始印记池（单元素上限5枚）"
+    ]
+  },
+  "teams": {
+    "101008": {
+      "heroId": "101008",
+      "heroName": "佩佩",
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "weaponId": "1468911",
+          "weaponName": "无光低语",
+          "setId": "11",
+          "setName": "行旅磨锋",
+          "soulId": "10083",
+          "soulName": "一梦千约"
+        },
+        {
+          "slot": 2,
+          "heroId": "108002",
+          "heroName": "璐璐卡",
+          "weaponId": "1469211",
+          "weaponName": "潮汐圣典",
+          "setId": "13",
+          "setName": "摧锋",
+          "soulId": "10032",
+          "soulName": "唤灵"
+        }
+      ],
+      "slots": [
+        {
+          "slotIdx": 0,
+          "slotRole": "mainC",
+          "ownerHeroId": "101008",
+          "ownerHeroName": "佩佩",
+          "petId": "500933",
+          "petName": "黄羽阿尔比",
+          "element": "光",
+          "stage": "成熟期",
+          "ultCooldownSec": 18,
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500933:u_light:SSS",
+              "group": "pet:500933:u_light",
+              "name": "黄羽阿尔比·灵光狂闪(搭档光伤+15%)",
+              "kind": "element",
+              "value": 15,
+              "element": "光",
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500933",
+              "petName": "黄羽阿尔比"
+            },
+            {
+              "id": "pet:500933:u_cd:SSS",
+              "group": "pet:500933:u_cd",
+              "name": "黄羽阿尔比·灵光狂闪(搭档暴伤+15%)",
+              "kind": "critDamage",
+              "value": 15,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500933",
+              "petName": "黄羽阿尔比"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 7.17,
+          "withoutThisSlotScore": 3960197.75,
+          "reason": "以「灵光狂闪」（16s）提供搭档光伤+15%与暴伤+15%，SSS与S潜能完全无衰减。佩佩在14.2s主轴中光属性占比约37.94%，光伤属稀缺独立属伤乘区，且+15%暴伤惠及全段地/光输出；反观地系超限体角斗蜥仅给+8%地搭档攻击（S潜能+7%），因队伍攻击%已高度稀释而被黄羽阿尔比反超（+7.17% vs 角斗蜥保留率98.21%）。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500042",
+              "petName": "角斗蜥",
+              "element": "地",
+              "stage": "超限体",
+              "score7030": 4167947.64,
+              "retainPct": 98.21,
+              "vsZeroPct": 23.27,
+              "marks": {},
+              "utilityTags": [
+                "破架势"
+              ],
+              "reason": "仅限主C地属性位（mainOnly）触发「角斗重锤」地搭档+8%攻击（S潜能+7%），因佩佩团队内攻击乘区已高度稀释（修行中+昂扬2+一梦千约+唤灵+柯瑞夏），实算低于黄羽阿尔比的光伤+15%+暴伤+15%，但特技3990.6%地伤+破架势表现优秀；功能标签：破架势"
+            },
+            {
+              "rank": 2,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "score7030": 4147886.71,
+              "retainPct": 97.73,
+              "vsZeroPct": 22.68,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "特技「流光烬灭」(18s CD)发射6枚星光弹保守叠6层「烬灭」降敌方防御-9.6%（长线暖机12弹可达满层-16%），属全队独立减防乘区且SSS与S潜能不衰减；功能标签：回能"
+            },
+            {
+              "rank": 3,
+              "petId": "500137",
+              "petName": "磐甲兽",
+              "element": "地",
+              "stage": "成熟期",
+              "score7030": 4083928.19,
+              "retainPct": 96.23,
+              "vsZeroPct": 20.79,
+              "marks": {
+                "地": 1
+              },
+              "utilityTags": [
+                "破架势",
+                "产印记"
+              ],
+              "reason": "「磐岩护甲」将自身30%基础防御力转化为地属性友方攻击力（SSS +192.53 / S +163.36，佩佩吃满），特技附带+25%自身破架势效率并产1地印记；功能标签：破架势、产印记"
+            },
+            {
+              "rank": 4,
+              "petId": "500364",
+              "petName": "阿玛尔蒂亚",
+              "element": "水、光",
+              "stage": "超限体",
+              "score7030": 4079185.09,
+              "retainPct": 96.11,
+              "vsZeroPct": 20.65,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "驱散/免疫"
+              ],
+              "reason": "「层浪」+3.5%水/光伤与「辉光甘泉」+17.4%水/光伤（S为15.3%）合计对水/光双属性+20.9%增伤，兼顾群奶与免疫裂伤/中毒；功能标签：治疗、驱散/免疫"
+            },
+            {
+              "rank": 5,
+              "petId": "500246",
+              "petName": "烈焰角牛",
+              "element": "火",
+              "stage": "成熟期",
+              "score7030": 4077055.9,
+              "retainPct": 96.06,
+              "vsZeroPct": 20.58,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "生效Buff：烈焰角牛·烈焰冲击(搭档攻%)(4.5%)"
+            }
+          ]
+        },
+        {
+          "slotIdx": 1,
+          "slotRole": "teammate1",
+          "ownerHeroId": "101014",
+          "ownerHeroName": "兰香子",
+          "petId": "500558",
+          "petName": "黑白无安",
+          "element": "暗",
+          "stage": "成熟期",
+          "ultCooldownSec": 24,
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500558:t_cr:SSS",
+              "group": "pet:500558:t_cr",
+              "name": "黑白无安·幽火(全队暴击+9.5%)",
+              "kind": "critRate",
+              "value": 9.5,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500558",
+              "petName": "黑白无安"
+            },
+            {
+              "id": "pet:500558:u_cd:SSS",
+              "group": "pet:500558:u_cd",
+              "name": "黑白无安·特技(全队暴伤)",
+              "kind": "critDamage",
+              "value": 7.2,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500558",
+              "petName": "黑白无安"
+            }
+          ],
+          "extraMarks": {
+            "暗": 1
+          },
+          "soloContributionPct": 9.58,
+          "withoutThisSlotScore": 3873186.75,
+          "reason": "全队唯一稳定同时提供「常驻+9.5%暴击率（幽火）」与「全队+7.2%暴伤（摄灵领域16s，S潜能+5.3%）」的双爆奇波，并附赠1枚暗印记（助推「热火朝天」等元素计数）。佩佩自身及兰香子不带暴击率团队拐（仅璐璐卡供暴击），黑白无安单槽边际贡献高达+9.58%居全队之首。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "score7030": 4116995.01,
+              "retainPct": 97.01,
+              "vsZeroPct": 21.76,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心（15s），「萝冠之息」全队+5.7%暴击率（16s）并产1木印记，SSS与S潜能数值零衰减；功能标签：产印记"
+            },
+            {
+              "rank": 2,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "score7030": 4056759.14,
+              "retainPct": 95.59,
+              "vsZeroPct": 19.98,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "特技「流光烬灭」(18s CD)发射6枚星光弹保守叠6层「烬灭」降敌方防御-9.6%（长线暖机12弹可达满层-16%），属全队独立减防乘区且SSS与S潜能不衰减；功能标签：回能"
+            },
+            {
+              "rank": 3,
+              "petId": "500137",
+              "petName": "磐甲兽",
+              "element": "地",
+              "stage": "成熟期",
+              "score7030": 3994203.39,
+              "retainPct": 94.11,
+              "vsZeroPct": 18.13,
+              "marks": {
+                "地": 1
+              },
+              "utilityTags": [
+                "破架势",
+                "产印记"
+              ],
+              "reason": "「磐岩护甲」将自身30%基础防御力转化为地属性友方攻击力（SSS +192.53 / S +163.36，佩佩吃满），特技附带+25%自身破架势效率并产1地印记；功能标签：破架势、产印记"
+            },
+            {
+              "rank": 4,
+              "petId": "500364",
+              "petName": "阿玛尔蒂亚",
+              "element": "水、光",
+              "stage": "超限体",
+              "score7030": 3987287.41,
+              "retainPct": 93.95,
+              "vsZeroPct": 17.93,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "驱散/免疫"
+              ],
+              "reason": "「层浪」+3.5%水/光伤与「辉光甘泉」+17.4%水/光伤（S为15.3%）合计对水/光双属性+20.9%增伤，兼顾群奶与免疫裂伤/中毒；功能标签：治疗、驱散/免疫"
+            },
+            {
+              "rank": 5,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "score7030": 3983216.66,
+              "retainPct": 93.85,
+              "vsZeroPct": 17.81,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技「雷霆闪击」施加4%全伤易伤（16s）并产1雷印记，SSS与S潜能不衰减；功能标签：产印记"
+            }
+          ]
+        },
+        {
+          "slotIdx": 2,
+          "slotRole": "teammate2",
+          "ownerHeroId": "108002",
+          "ownerHeroName": "璐璐卡",
+          "petId": "500537",
+          "petName": "柯瑞夏",
+          "element": "木、光",
+          "stage": "超限体",
+          "ultCooldownSec": 24,
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500537:u_atk:SSS",
+              "group": "pet:500537:u_atk",
+              "name": "柯瑞夏·丰收领域(领域友方攻%)",
+              "kind": "statPercent",
+              "value": 9.9,
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500537",
+              "petName": "柯瑞夏"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 6.94,
+          "withoutThisSlotScore": 3968579.63,
+          "reason": "「丰收领域」(24s CD)提供7.5s全队攻击+9.9%（S潜能+8.7%）与持续群奶，在佩佩队无其他刚需元素/双爆奇波竞位时，以通用攻击%与「黄金永恒」每场1次满血30%复活兜底稳居3号位最佳（单槽边际贡献+6.94%，与高泛用减防手流光烬灭星喵拉开约2%差距）。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "score7030": 4156663.81,
+              "retainPct": 97.94,
+              "vsZeroPct": 22.94,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "特技「流光烬灭」(18s CD)发射6枚星光弹保守叠6层「烬灭」降敌方防御-9.6%（长线暖机12弹可达满层-16%），属全队独立减防乘区且SSS与S潜能不衰减；功能标签：回能"
+            },
+            {
+              "rank": 2,
+              "petId": "500137",
+              "petName": "磐甲兽",
+              "element": "地",
+              "stage": "成熟期",
+              "score7030": 4101183.3,
+              "retainPct": 96.63,
+              "vsZeroPct": 21.3,
+              "marks": {
+                "地": 1
+              },
+              "utilityTags": [
+                "破架势",
+                "产印记"
+              ],
+              "reason": "「磐岩护甲」将自身30%基础防御力转化为地属性友方攻击力（SSS +192.53 / S +163.36，佩佩吃满），特技附带+25%自身破架势效率并产1地印记；功能标签：破架势、产印记"
+            },
+            {
+              "rank": 3,
+              "petId": "500364",
+              "petName": "阿玛尔蒂亚",
+              "element": "水、光",
+              "stage": "超限体",
+              "score7030": 4085296.82,
+              "retainPct": 96.26,
+              "vsZeroPct": 20.83,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "驱散/免疫"
+              ],
+              "reason": "「层浪」+3.5%水/光伤与「辉光甘泉」+17.4%水/光伤（S为15.3%）合计对水/光双属性+20.9%增伤，兼顾群奶与免疫裂伤/中毒；功能标签：治疗、驱散/免疫"
+            },
+            {
+              "rank": 4,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "score7030": 4081041.77,
+              "retainPct": 96.16,
+              "vsZeroPct": 20.7,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技「雷霆闪击」施加4%全伤易伤（16s）并产1雷印记，SSS与S潜能不衰减；功能标签：产印记"
+            },
+            {
+              "rank": 5,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "score7030": 4077115.08,
+              "retainPct": 96.07,
+              "vsZeroPct": 20.59,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "生效Buff：驮驮龙·折光表皮(全队光超限+22%)(22%) + 驮驮龙·特技(全队攻%)(3.9%)；产印记：{\"光\":1}；功能标签：产印记"
+            }
+          ]
+        }
+      ],
+      "combinedCustomBuffs": [
+        {
+          "id": "pet:500933:u_light:SSS",
+          "group": "pet:500933:u_light",
+          "name": "黄羽阿尔比·灵光狂闪(搭档光伤+15%)",
+          "kind": "element",
+          "value": 15,
+          "element": "光",
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500933",
+          "petName": "黄羽阿尔比"
+        },
+        {
+          "id": "pet:500933:u_cd:SSS",
+          "group": "pet:500933:u_cd",
+          "name": "黄羽阿尔比·灵光狂闪(搭档暴伤+15%)",
+          "kind": "critDamage",
+          "value": 15,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500933",
+          "petName": "黄羽阿尔比"
+        },
+        {
+          "id": "pet:500558:t_cr:SSS",
+          "group": "pet:500558:t_cr",
+          "name": "黑白无安·幽火(全队暴击+9.5%)",
+          "kind": "critRate",
+          "value": 9.5,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500558",
+          "petName": "黑白无安"
+        },
+        {
+          "id": "pet:500558:u_cd:SSS",
+          "group": "pet:500558:u_cd",
+          "name": "黑白无安·特技(全队暴伤)",
+          "kind": "critDamage",
+          "value": 7.2,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500558",
+          "petName": "黑白无安"
+        },
+        {
+          "id": "pet:500537:u_atk:SSS",
+          "group": "pet:500537:u_atk",
+          "name": "柯瑞夏·丰收领域(领域友方攻%)",
+          "kind": "statPercent",
+          "value": 9.9,
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500537",
+          "petName": "柯瑞夏"
+        }
+      ],
+      "combinedExtraMarks": {
+        "暗": 1
+      },
+      "metricsWithoutPets": {
+        "score7030": 3381103.89,
+        "expNormal": 2600850,
+        "expBroken": 5201696.3,
+        "dpsNormal": 260085,
+        "dpsBroken": 520169.63,
+        "dps7030": 338110.39,
+        "v2_14_2s_score7030": 4936987.17
+      },
+      "metricsWithPets": {
+        "score7030": 4244093.82,
+        "expNormal": 3264688.69,
+        "expBroken": 6529372.45,
+        "dpsNormal": 326468.86900000006,
+        "dpsBroken": 652937.2445000001,
+        "dps7030": 424409.38,
+        "score7030_S": 4185758.39,
+        "v2_14_2s_score7030": 6204089.46
+      },
+      "petGainPct": 25.52,
+      "petGainPct_S": 23.8,
+      "petGainPct_v2_14_2s": 25.67,
+      "sPotentialRankStable": true,
+      "sPotentialNote": "S潜能下「黄羽阿尔比+黑白无安+柯瑞夏」总分4,185,758.39（较无宠+23.80%），依然稳居全组合第1（领先S第2名「黄羽阿尔比+黑白无安+流光烬灭星喵」4,132,046.71约+1.30%）。值得注意的是，S潜能下「流光烬灭星喵」（-9.6%减防不随潜能衰减）会反超「角斗蜥+黑白无安+柯瑞夏」（4,085,260.94）跃升组合榜第2，低潜能期星喵性价比极高。",
+      "petUnlockedTopTeamVariant": null,
+      "v2PrimaryMetrics": {
+        "rotationId": "101008_v2_double_charged_14_2s",
+        "cycleDurationSec": 14.2,
+        "metricsNoPet": {
+          "expNormal": 3797683.5,
+          "expBroken": 7595362.4,
+          "score7030": 4936987.17,
+          "dpsNormal": 267442.5,
+          "dpsBroken": 534884.68,
+          "dps7030": 347675.15
+        },
+        "metricsWithPets": {
+          "expNormal": 4772377.65,
+          "expBroken": 9544750.36,
+          "score7030": 6204089.46,
+          "dpsNormal": 336082.93,
+          "dpsBroken": 672165.52,
+          "dps7030": 436907.71
+        }
+      }
+    },
+    "101010": {
+      "heroId": "101010",
+      "heroName": "涂山小玉",
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "weaponName": "无光低语",
+          "setName": "摧锋(4)",
+          "soulName": "一梦千约"
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "weaponName": "古木之谕",
+          "setName": "愈伤的慈悲(4)",
+          "soulName": "新生"
+        }
+      ],
+      "slots": [
+        {
+          "slotIdx": 0,
+          "slotRole": "主C",
+          "ownerHeroId": "101010",
+          "ownerHeroName": "涂山小玉",
+          "petId": "500125",
+          "petName": "岚音花",
+          "element": "风",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500125:t_ovl:SSS",
+              "group": "pet-trait:花灵",
+              "name": "岚音花·花灵(搭档超限强度+13%)",
+              "kind": "overloadPercent",
+              "value": 13,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500125",
+              "petName": "岚音花"
+            },
+            {
+              "id": "pet:500125:u_wind:SSS",
+              "group": "pet:500125:u_wind",
+              "name": "岚音花·风场(风伤3层)",
+              "kind": "element",
+              "value": 4.2,
+              "element": "风",
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500125",
+              "petName": "岚音花"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 7.14,
+          "reason": "花灵(搭档超限强度+13%) + 风场(风伤3层)。风系与超限核心主C宠，「花灵」给搭档+13%超限强度，风场叠3层全队+4.2%风伤。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500537",
+              "petName": "柯瑞夏",
+              "element": "木、光",
+              "stage": "超限体",
+              "retainPct": 98.75,
+              "score7030": 4975615.29,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "复活兜底"
+              ],
+              "reason": "丰收领域(领域友方攻%)；功能[治疗/复活兜底]。超限体高基础生命撑起丰收领域全队+9.9%攻击，同时提供7.5s持续抬血与搭档濒死重整兜底。"
+            },
+            {
+              "rank": 2,
+              "petId": "500166",
+              "petName": "电音花",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 98.73,
+              "score7030": 4974299.07,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "花灵(搭档超限强度+13%)；+1雷印记；功能[产印记]。主C位仅吃通用「花灵」搭档超限强度+13%，无风场风伤故略逊岚音花；「雷音乐章」限自身外友方，切勿给雷C自身以外的定位误算。"
+            },
+            {
+              "rank": 3,
+              "petId": "500367",
+              "petName": "晶晶萤",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 98.6,
+              "score7030": 4967918.03,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "治疗",
+                "护盾",
+                "产印记"
+              ],
+              "reason": "+1光印记；功能[治疗/护盾/产印记]。补1枚光印记且附带群体护盾与每跳治疗，适合需要4光全闭环或高压生存场合。"
+            },
+            {
+              "rank": 4,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 98.6,
+              "score7030": 4967701.86,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 5,
+              "petId": "500371",
+              "petName": "摩空球",
+              "element": "风",
+              "stage": "成熟期",
+              "retainPct": 97.77,
+              "score7030": 4925897.27,
+              "marks": {},
+              "utilityTags": [
+                "治疗"
+              ],
+              "reason": "风压(搭档风伤+9%) + 特技(全队超限强度%)；功能[治疗]。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 1,
+          "slotRole": "队友1",
+          "ownerHeroId": "101014",
+          "ownerHeroName": "兰香子",
+          "petId": "500313",
+          "petName": "绒心布里尼",
+          "element": "光、火",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [],
+          "extraMarks": {
+            "光": 2
+          },
+          "soloContributionPct": 12.84,
+          "reason": "+2光印记；功能[产印记]。全图鉴唯一单宠稳定产2枚光印记的成熟期奇波，搭配高特技倍率直接撑起小玉光超限爆发。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500367",
+              "petName": "晶晶萤",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 94.31,
+              "score7030": 4751649.57,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "治疗",
+                "护盾",
+                "产印记"
+              ],
+              "reason": "+1光印记；功能[治疗/护盾/产印记]。补1枚光印记且附带群体护盾与每跳治疗，适合需要4光全闭环或高压生存场合。"
+            },
+            {
+              "rank": 2,
+              "petId": "500537",
+              "petName": "柯瑞夏",
+              "element": "木、光",
+              "stage": "超限体",
+              "retainPct": 93.76,
+              "score7030": 4724141.32,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "复活兜底"
+              ],
+              "reason": "丰收领域(领域友方攻%)；功能[治疗/复活兜底]。超限体高基础生命撑起丰收领域全队+9.9%攻击，同时提供7.5s持续抬血与搭档濒死重整兜底。"
+            },
+            {
+              "rank": 3,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 93.62,
+              "score7030": 4716882.53,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 4,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 92.65,
+              "score7030": 4667960.88,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 5,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 91.78,
+              "score7030": 4624003.8,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 2,
+          "slotRole": "队友2",
+          "ownerHeroId": "107002",
+          "ownerHeroName": "米砂",
+          "petId": "500206",
+          "petName": "驮驮龙",
+          "element": "光",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500206:t_lovl:SSS",
+              "group": "pet:500206:t_lovl",
+              "name": "驮驮龙·折光表皮(全队光超限+22%)",
+              "kind": "overloadDamage",
+              "value": 22,
+              "element": "光",
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500206",
+              "petName": "驮驮龙"
+            },
+            {
+              "id": "pet:500206:u_atk:SSS",
+              "group": "pet:500206:u_atk",
+              "name": "驮驮龙·特技(全队攻%)",
+              "kind": "statPercent",
+              "value": 3.9,
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500206",
+              "petName": "驮驮龙"
+            }
+          ],
+          "extraMarks": {
+            "光": 1
+          },
+          "soloContributionPct": 10.23,
+          "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500537",
+              "petName": "柯瑞夏",
+              "element": "木、光",
+              "stage": "超限体",
+              "retainPct": 96.11,
+              "score7030": 4842230.01,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "复活兜底"
+              ],
+              "reason": "丰收领域(领域友方攻%)；功能[治疗/复活兜底]。超限体高基础生命撑起丰收领域全队+9.9%攻击，同时提供7.5s持续抬血与搭档濒死重整兜底。"
+            },
+            {
+              "rank": 2,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 95.83,
+              "score7030": 4828454.21,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 3,
+              "petId": "500367",
+              "petName": "晶晶萤",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 95.56,
+              "score7030": 4814656.56,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "治疗",
+                "护盾",
+                "产印记"
+              ],
+              "reason": "+1光印记；功能[治疗/护盾/产印记]。补1枚光印记且附带群体护盾与每跳治疗，适合需要4光全闭环或高压生存场合。"
+            },
+            {
+              "rank": 4,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 94.86,
+              "score7030": 4779422.62,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 5,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 94.01,
+              "score7030": 4736471.12,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            }
+          ]
+        }
+      ],
+      "combinedCustomBuffs": [
+        {
+          "id": "pet:500125:t_ovl:SSS",
+          "group": "pet-trait:花灵",
+          "name": "岚音花·花灵(搭档超限强度+13%)",
+          "kind": "overloadPercent",
+          "value": 13,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500125",
+          "petName": "岚音花"
+        },
+        {
+          "id": "pet:500125:u_wind:SSS",
+          "group": "pet:500125:u_wind",
+          "name": "岚音花·风场(风伤3层)",
+          "kind": "element",
+          "value": 4.2,
+          "element": "风",
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500125",
+          "petName": "岚音花"
+        },
+        {
+          "id": "pet:500206:t_lovl:SSS",
+          "group": "pet:500206:t_lovl",
+          "name": "驮驮龙·折光表皮(全队光超限+22%)",
+          "kind": "overloadDamage",
+          "value": 22,
+          "element": "光",
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500206",
+          "petName": "驮驮龙"
+        },
+        {
+          "id": "pet:500206:u_atk:SSS",
+          "group": "pet:500206:u_atk",
+          "name": "驮驮龙·特技(全队攻%)",
+          "kind": "statPercent",
+          "value": 3.9,
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500206",
+          "petName": "驮驮龙"
+        }
+      ],
+      "combinedExtraMarks": {
+        "光": 3
+      },
+      "metricsWithoutPets": {
+        "expNormal": 3506647.97,
+        "expBroken": 4541680.72,
+        "score7030": 3817157.79,
+        "dps7030": 235627.02,
+        "consumedMarks": {
+          "风": 5
+        }
+      },
+      "metricsWithPets": {
+        "expNormal": 4713860.85,
+        "expBroken": 5795666.45,
+        "score7030": 5038402.53,
+        "dpsNormal": 290979.06,
+        "dpsBroken": 357757.19,
+        "dps7030": 311012.5,
+        "consumedMarks": {
+          "光": 3,
+          "风": 5
+        }
+      },
+      "petGainPct": 31.99,
+      "sPotentialRankStable": true,
+      "sPotentialNote": "S潜能排名完全稳定：第1名仍为「岚音花 + 绒心布里尼 + 驮驮龙」，S潜能70/30为5,006,633（+31.16%），较SSS潜能(5,038,403，+31.99%)仅小幅回落0.63%，零潜能翻转风险。",
+      "petUnlockedTopTeamVariant": null,
+      "v2PrimaryMetrics": {
+        "rotationId": "101010_v2_light_patch_16_2s",
+        "cycleDurationSec": 16.2,
+        "metricsNoPet": {
+          "dur": 16.2,
+          "expNormal": 3506647.97,
+          "expBroken": 4541680.72,
+          "score7030": 3817157.79,
+          "dpsNormal": 216459.75,
+          "dpsBroken": 280350.66,
+          "dps7030": 235627.02,
+          "overloadSharePct": 70.48,
+          "consumedMarks": {
+            "风": 5
+          },
+          "warnings": []
+        },
+        "metricsWithPets": {
+          "dur": 16.2,
+          "expNormal": 4713860.85,
+          "expBroken": 5795666.45,
+          "score7030": 5038402.53,
+          "dpsNormal": 290979.06,
+          "dpsBroken": 357757.19,
+          "dps7030": 311012.5,
+          "overloadSharePct": 77.17,
+          "consumedMarks": {
+            "光": 3,
+            "风": 5
+          },
+          "warnings": []
+        }
+      }
+    },
+    "103002": {
+      "heroId": "103002",
+      "heroName": "红宝石",
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "108002",
+          "heroName": "璐璐卡",
+          "weaponName": "潮汐圣典",
+          "setName": "行旅磨锋(4)",
+          "soulName": "唤灵"
+        },
+        {
+          "slot": 2,
+          "heroId": "112001",
+          "heroName": "姬瑟贝露",
+          "weaponName": "迅霆断岳",
+          "setName": "摧锋(4)",
+          "soulName": "热火朝天"
+        }
+      ],
+      "slots": [
+        {
+          "slotIdx": 0,
+          "slotRole": "主C",
+          "ownerHeroId": "103002",
+          "ownerHeroName": "红宝石",
+          "petId": "500766",
+          "petName": "燎焰炽龙",
+          "element": "火",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500766:u_cr:SSS",
+              "group": "pet:500766:u_cr",
+              "name": "燎焰炽龙·燎焰(火搭档暴击+16%)",
+              "kind": "critRate",
+              "value": 16,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500766",
+              "petName": "燎焰炽龙"
+            },
+            {
+              "id": "pet:500766:u_cd:SSS",
+              "group": "pet:500766:u_cd",
+              "name": "燎焰炽龙·燎焰(火搭档暴伤+30%)",
+              "kind": "critDamage",
+              "value": 30,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500766",
+              "petName": "燎焰炽龙"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 9.92,
+          "reason": "燎焰(火搭档暴击+16%) + 燎焰(火搭档暴伤+30%)。火属性主C绝对专属宠，特技直给火搭档+16%暴击率与+30%暴伤，乘区无可替代。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500820",
+              "petName": "雷雷云",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 96.45,
+              "score7030": 5846469.24,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "蓄变电芯(雷友暴伤+22%) + 特技(敌受雷伤)。红宝石兼具火/雷双属性，可白嫖特质「蓄变电芯」雷友+22%暴伤（满收益直逼流光烬灭星喵）。"
+            },
+            {
+              "rank": 2,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 95.68,
+              "score7030": 5799672.02,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 3,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 95.15,
+              "score7030": 5767678.42,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。"
+            },
+            {
+              "rank": 4,
+              "petId": "500933",
+              "petName": "黄羽阿尔比",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 94.7,
+              "score7030": 5740187.14,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "灵光狂闪(搭档光伤+15%) + 灵光狂闪(搭档暴伤+15%)。"
+            },
+            {
+              "rank": 5,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 94.64,
+              "score7030": 5736398.31,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 1,
+          "slotRole": "队友1",
+          "ownerHeroId": "108002",
+          "ownerHeroName": "璐璐卡",
+          "petId": "500537",
+          "petName": "柯瑞夏",
+          "element": "木、光",
+          "stage": "超限体",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500537:u_atk:SSS",
+              "group": "pet:500537:u_atk",
+              "name": "柯瑞夏·丰收领域(领域友方攻%)",
+              "kind": "statPercent",
+              "value": 9.9,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500537",
+              "petName": "柯瑞夏"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 6.85,
+          "reason": "丰收领域(领域友方攻%)；功能[治疗/复活兜底]。超限体高基础生命撑起丰收领域全队+9.9%攻击，同时提供7.5s持续抬血与搭档濒死重整兜底。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500820",
+              "petName": "雷雷云",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 98.84,
+              "score7030": 5991275.4,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "蓄变电芯(雷友暴伤+22%) + 特技(敌受雷伤)。红宝石兼具火/雷双属性，可白嫖特质「蓄变电芯」雷友+22%暴伤（满收益直逼流光烬灭星喵）。"
+            },
+            {
+              "rank": 2,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 98.19,
+              "score7030": 5951485.3,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。"
+            },
+            {
+              "rank": 3,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 97.37,
+              "score7030": 5901844.79,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 4,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 97.37,
+              "score7030": 5901844.79,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            },
+            {
+              "rank": 5,
+              "petId": "500370",
+              "petName": "音霸蛙",
+              "element": "风、雷",
+              "stage": "成熟期",
+              "retainPct": 96.96,
+              "score7030": 5876911,
+              "marks": {
+                "风": 1
+              },
+              "utilityTags": [
+                "治疗",
+                "回能",
+                "产印记"
+              ],
+              "reason": "演奏家(全队攻1层保守)；+1风印记；功能[治疗/回能/产印记]。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 2,
+          "slotRole": "队友2",
+          "ownerHeroId": "112001",
+          "ownerHeroName": "姬瑟贝露",
+          "petId": "500753",
+          "petName": "流光烬灭星喵",
+          "element": "暗、火",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500753:u_def:SSS",
+              "group": "pet:500753:u_def",
+              "name": "流光烬灭星喵·烬灭(单轮6层保守-9.6%防)",
+              "kind": "defenseReduction",
+              "value": 9.6,
+              "scope": "enemy",
+              "slotSource": "teammate2",
+              "petId": "500753",
+              "petName": "流光烬灭星喵"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 5.65,
+          "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500820",
+              "petName": "雷雷云",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 99.97,
+              "score7030": 6059322.2,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "蓄变电芯(雷友暴伤+22%) + 特技(敌受雷伤)。红宝石兼具火/雷双属性，可白嫖特质「蓄变电芯」雷友+22%暴伤（满收益直逼流光烬灭星喵）。"
+            },
+            {
+              "rank": 2,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 99,
+              "score7030": 6001031.9,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。"
+            },
+            {
+              "rank": 3,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 98.34,
+              "score7030": 5960617.61,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 4,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 98.34,
+              "score7030": 5960617.61,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            },
+            {
+              "rank": 5,
+              "petId": "500370",
+              "petName": "音霸蛙",
+              "element": "风、雷",
+              "stage": "成熟期",
+              "retainPct": 97.84,
+              "score7030": 5930444.8,
+              "marks": {
+                "风": 1
+              },
+              "utilityTags": [
+                "治疗",
+                "回能",
+                "产印记"
+              ],
+              "reason": "演奏家(全队攻1层保守)；+1风印记；功能[治疗/回能/产印记]。"
+            }
+          ]
+        }
+      ],
+      "combinedCustomBuffs": [
+        {
+          "id": "pet:500766:u_cr:SSS",
+          "group": "pet:500766:u_cr",
+          "name": "燎焰炽龙·燎焰(火搭档暴击+16%)",
+          "kind": "critRate",
+          "value": 16,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500766",
+          "petName": "燎焰炽龙"
+        },
+        {
+          "id": "pet:500766:u_cd:SSS",
+          "group": "pet:500766:u_cd",
+          "name": "燎焰炽龙·燎焰(火搭档暴伤+30%)",
+          "kind": "critDamage",
+          "value": 30,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500766",
+          "petName": "燎焰炽龙"
+        },
+        {
+          "id": "pet:500537:u_atk:SSS",
+          "group": "pet:500537:u_atk",
+          "name": "柯瑞夏·丰收领域(领域友方攻%)",
+          "kind": "statPercent",
+          "value": 9.9,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500537",
+          "petName": "柯瑞夏"
+        },
+        {
+          "id": "pet:500753:u_def:SSS",
+          "group": "pet:500753:u_def",
+          "name": "流光烬灭星喵·烬灭(单轮6层保守-9.6%防)",
+          "kind": "defenseReduction",
+          "value": 9.6,
+          "scope": "enemy",
+          "slotSource": "teammate2",
+          "petId": "500753",
+          "petName": "流光烬灭星喵"
+        }
+      ],
+      "combinedExtraMarks": {},
+      "metricsWithoutPets": {
+        "expNormal": 3234365.02,
+        "expBroken": 8735187.83,
+        "score7030": 4884611.87,
+        "dps7030": 250492.92,
+        "consumedMarks": {
+          "雷": 1,
+          "火": 2
+        }
+      },
+      "metricsWithPets": {
+        "expNormal": 4041107,
+        "expBroken": 10775396,
+        "score7030": 6061393.7,
+        "dpsNormal": 207236.26,
+        "dpsBroken": 552584.41,
+        "dps7030": 310840.7,
+        "consumedMarks": {
+          "雷": 1,
+          "火": 2
+        }
+      },
+      "petGainPct": 24.09,
+      "sPotentialRankStable": true,
+      "sPotentialNote": "S潜能排名完全稳定：第1名仍为「燎焰炽龙 + 柯瑞夏 + 流光烬灭星喵」，S潜能70/30为6,014,294（+23.13%），较SSS潜能(6,061,394，+24.09%)仅小幅回落0.78%，零潜能翻转风险。",
+      "petUnlockedTopTeamVariant": {
+        "unlocked": true,
+        "variantName": "奇波解锁终极跃迁阵：兰香子 + 璐璐卡（配燎焰炽龙 + 柯瑞夏 + 霆羽兽）",
+        "teammates": [
+          {
+            "heroId": "101014",
+            "heroName": "兰香子",
+            "weaponName": "无光低语",
+            "setName": "行旅磨锋(4)",
+            "soulName": "一梦千约"
+          },
+          {
+            "heroId": "108002",
+            "heroName": "璐璐卡",
+            "weaponName": "潮汐圣典",
+            "setName": "愈伤的慈悲(4)",
+            "soulName": "唤灵"
+          }
+        ],
+        "petIds": [
+          "500766",
+          "500537",
+          "500168"
+        ],
+        "petNames": [
+          "燎焰炽龙",
+          "柯瑞夏",
+          "霆羽兽"
+        ],
+        "rotationId": "103002_entry_thunder_3mag",
+        "cycleDurationSec": 19.5,
+        "metricsWithoutPets2Mag": {
+          "expNormal": 3645511.88,
+          "expBroken": 7184941.8,
+          "score7030": 4707340.86
+        },
+        "metricsWithPets3Mag": {
+          "expNormal": 5307406,
+          "expBroken": 10464613,
+          "score7030": 6854568.1,
+          "dps7030": 351516.31
+        },
+        "vsMainBestScorePct": 13.09,
+        "vsMainBestNormalPct": 31.34,
+        "v2_4magVariantOnMainTeam": {
+          "label": "主队2雷补雷4弹匣延展（23.9s）",
+          "petNames": [
+            "燎焰炽龙",
+            "柯瑞夏",
+            "霆羽兽"
+          ],
+          "score7030": 7317045.9,
+          "dps7030": 306152.55
+        },
+        "explanation": "红宝石主表按0宠机制锁定「璐璐卡+姬瑟贝露」(6,061,394)；一旦允许由2号位奇波「霆羽兽」前置补1枚雷印记，原本缺雷只能打2弹匣的「兰香子+璐璐卡」直接原地解锁3弹匣轴！不仅70/30总分飙至6,854,568（反超主队+13.09%），常态期望更飙至5,307,406（反超主队+31.34%），成为所有场景实战第一优解。"
+      },
+      "v2PrimaryMetrics": {
+        "rotationId": "103002_entry_thunder_3mag",
+        "cycleDurationSec": 19.5,
+        "metricsNoPet": {
+          "dur": 19.5,
+          "expNormal": 3234365.02,
+          "expBroken": 8735187.83,
+          "score7030": 4884611.87,
+          "dpsNormal": 165864.87,
+          "dpsBroken": 447958.35,
+          "dps7030": 250492.92,
+          "overloadSharePct": 2.97,
+          "consumedMarks": {
+            "雷": 1,
+            "火": 2
+          },
+          "warnings": []
+        },
+        "metricsWithPets": {
+          "dur": 19.5,
+          "expNormal": 4041107,
+          "expBroken": 10775396,
+          "score7030": 6061393.7,
+          "dpsNormal": 207236.26,
+          "dpsBroken": 552584.41,
+          "dps7030": 310840.7,
+          "overloadSharePct": 2.71,
+          "consumedMarks": {
+            "雷": 1,
+            "火": 2
+          },
+          "warnings": []
+        }
+      }
+    },
+    "107001": {
+      "heroId": "107001",
+      "heroName": "西芙莉雅",
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "weaponName": "无光低语",
+          "setName": "陷阵勇志(4)",
+          "soulName": "一梦千约"
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "weaponName": "古木之谕",
+          "setName": "愈伤的慈悲(4)",
+          "soulName": "新生"
+        }
+      ],
+      "slots": [
+        {
+          "slotIdx": 0,
+          "slotRole": "主C",
+          "ownerHeroId": "107001",
+          "ownerHeroName": "西芙莉雅",
+          "petId": "500125",
+          "petName": "岚音花",
+          "element": "风",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500125:t_ovl:SSS",
+              "group": "pet-trait:花灵",
+              "name": "岚音花·花灵(搭档超限强度+13%)",
+              "kind": "overloadPercent",
+              "value": 13,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500125",
+              "petName": "岚音花"
+            },
+            {
+              "id": "pet:500125:u_wind:SSS",
+              "group": "pet:500125:u_wind",
+              "name": "岚音花·风场(风伤3层)",
+              "kind": "element",
+              "value": 4.2,
+              "element": "风",
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500125",
+              "petName": "岚音花"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 9.84,
+          "reason": "花灵(搭档超限强度+13%) + 风场(风伤3层)。风系与超限核心主C宠，「花灵」给搭档+13%超限强度，风场叠3层全队+4.2%风伤。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500166",
+              "petName": "电音花",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 98.92,
+              "score7030": 2721748.95,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "花灵(搭档超限强度+13%)；+1雷印记；功能[产印记]。主C位仅吃通用「花灵」搭档超限强度+13%，无风场风伤故略逊岚音花；「雷音乐章」限自身外友方，切勿给雷C自身以外的定位误算。"
+            },
+            {
+              "rank": 2,
+              "petId": "500185",
+              "petName": "森彩灵蝶",
+              "element": "风、光",
+              "stage": "超限体",
+              "retainPct": 96.59,
+              "score7030": 2657656.13,
+              "marks": {
+                "风": 1
+              },
+              "utilityTags": [
+                "破架势",
+                "产印记"
+              ],
+              "reason": "活性磷粉(搭档攻1层保守) + 幻惑之风(风搭档超限强度%)；+1风印记；功能[破架势/产印记]。"
+            },
+            {
+              "rank": 3,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 95.99,
+              "score7030": 2641302.8,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 4,
+              "petId": "500371",
+              "petName": "摩空球",
+              "element": "风",
+              "stage": "成熟期",
+              "retainPct": 95.82,
+              "score7030": 2636433.85,
+              "marks": {},
+              "utilityTags": [
+                "治疗"
+              ],
+              "reason": "风压(搭档风伤+9%) + 特技(全队超限强度%)；功能[治疗]。"
+            },
+            {
+              "rank": 5,
+              "petId": "500045",
+              "petName": "幻蝶",
+              "element": "风、光",
+              "stage": "成熟期",
+              "retainPct": 95.67,
+              "score7030": 2632435.07,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "活性磷粉(搭档攻1层保守) + 特技(风搭档超限强度%)。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 1,
+          "slotRole": "队友1",
+          "ownerHeroId": "101014",
+          "ownerHeroName": "兰香子",
+          "petId": "500751",
+          "petName": "莱朵斯",
+          "element": "木",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500751:t_cd:SSS",
+              "group": "pet-trait:华贵皮毛",
+              "name": "莱朵斯·华贵皮毛(暴伤)",
+              "kind": "critDamage",
+              "value": 6.5,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500751",
+              "petName": "莱朵斯"
+            },
+            {
+              "id": "pet:500751:t_oc:SSS",
+              "group": "pet-trait:华贵皮毛:oc",
+              "name": "莱朵斯·华贵皮毛(超限会心)",
+              "kind": "overloadCrit",
+              "value": 6.5,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500751",
+              "petName": "莱朵斯"
+            },
+            {
+              "id": "pet:500751:u_wood:SSS",
+              "group": "pet:500751:u_wood",
+              "name": "莱朵斯·特技(全队木伤)",
+              "kind": "element",
+              "value": 4.2,
+              "element": "木",
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500751",
+              "petName": "莱朵斯"
+            }
+          ],
+          "extraMarks": {
+            "木": 1
+          },
+          "soloContributionPct": 19.89,
+          "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 99.47,
+              "score7030": 2736986.94,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 2,
+              "petId": "500209",
+              "petName": "森境鹿",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 98.53,
+              "score7030": 2710979.03,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "森林祝福(木友超限会心+7%) + 特技(木友攻%)；+1木印记；功能[产印记]。木印记触发「森林祝福」+7%木友超限会心，特技+2.4%木友攻击与+1木印记。"
+            },
+            {
+              "rank": 3,
+              "petId": "500024",
+              "petName": "菜鸡",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 95.37,
+              "score7030": 2624036.82,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "治疗",
+                "产印记"
+              ],
+              "reason": "+1木印记；功能[治疗/产印记]。"
+            },
+            {
+              "rank": 4,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 87.95,
+              "score7030": 2419994.84,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 5,
+              "petId": "500140",
+              "petName": "炎晶甲",
+              "element": "火、地",
+              "stage": "成熟期",
+              "retainPct": 86.26,
+              "score7030": 2373385.46,
+              "marks": {
+                "火": 1
+              },
+              "utilityTags": [
+                "回能",
+                "产印记"
+              ],
+              "reason": "蓄能结晶(全队超强4层保守) + 特技(火友超强%)；+1火印记；功能[回能/产印记]。特质「蓄能结晶」全队+5.2%超限强度，特技专拐火属性友方+8.3%超限强度并产1火印记。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 2,
+          "slotRole": "队友2",
+          "ownerHeroId": "107002",
+          "ownerHeroName": "米砂",
+          "petId": "500537",
+          "petName": "柯瑞夏",
+          "element": "木、光",
+          "stage": "超限体",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500537:u_atk:SSS",
+              "group": "pet:500537:u_atk",
+              "name": "柯瑞夏·丰收领域(领域友方攻%)",
+              "kind": "statPercent",
+              "value": 9.9,
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500537",
+              "petName": "柯瑞夏"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 6.57,
+          "reason": "丰收领域(领域友方攻%)；功能[治疗/复活兜底]。超限体高基础生命撑起丰收领域全队+9.9%攻击，同时提供7.5s持续抬血与搭档濒死重整兜底。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 98.94,
+              "score7030": 2722263.09,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 2,
+              "petId": "500140",
+              "petName": "炎晶甲",
+              "element": "火、地",
+              "stage": "成熟期",
+              "retainPct": 97.13,
+              "score7030": 2672664.08,
+              "marks": {
+                "火": 1
+              },
+              "utilityTags": [
+                "回能",
+                "产印记"
+              ],
+              "reason": "蓄能结晶(全队超强4层保守) + 特技(火友超强%)；+1火印记；功能[回能/产印记]。特质「蓄能结晶」全队+5.2%超限强度，特技专拐火属性友方+8.3%超限强度并产1火印记。"
+            },
+            {
+              "rank": 3,
+              "petId": "500209",
+              "petName": "森境鹿",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 97.1,
+              "score7030": 2671820.78,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "森林祝福(木友超限会心+7%) + 特技(木友攻%)；+1木印记；功能[产印记]。木印记触发「森林祝福」+7%木友超限会心，特技+2.4%木友攻击与+1木印记。"
+            },
+            {
+              "rank": 4,
+              "petId": "500715",
+              "petName": "蓝晶刺",
+              "element": "冰、地",
+              "stage": "成熟期",
+              "retainPct": 96.81,
+              "score7030": 2663824.26,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "蓄能结晶(全队超强4层保守)；功能[回能]。"
+            },
+            {
+              "rank": 5,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 96.26,
+              "score7030": 2648668.09,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。"
+            }
+          ]
+        }
+      ],
+      "combinedCustomBuffs": [
+        {
+          "id": "pet:500125:t_ovl:SSS",
+          "group": "pet-trait:花灵",
+          "name": "岚音花·花灵(搭档超限强度+13%)",
+          "kind": "overloadPercent",
+          "value": 13,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500125",
+          "petName": "岚音花"
+        },
+        {
+          "id": "pet:500125:u_wind:SSS",
+          "group": "pet:500125:u_wind",
+          "name": "岚音花·风场(风伤3层)",
+          "kind": "element",
+          "value": 4.2,
+          "element": "风",
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500125",
+          "petName": "岚音花"
+        },
+        {
+          "id": "pet:500751:t_cd:SSS",
+          "group": "pet-trait:华贵皮毛",
+          "name": "莱朵斯·华贵皮毛(暴伤)",
+          "kind": "critDamage",
+          "value": 6.5,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500751",
+          "petName": "莱朵斯"
+        },
+        {
+          "id": "pet:500751:t_oc:SSS",
+          "group": "pet-trait:华贵皮毛:oc",
+          "name": "莱朵斯·华贵皮毛(超限会心)",
+          "kind": "overloadCrit",
+          "value": 6.5,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500751",
+          "petName": "莱朵斯"
+        },
+        {
+          "id": "pet:500751:u_wood:SSS",
+          "group": "pet:500751:u_wood",
+          "name": "莱朵斯·特技(全队木伤)",
+          "kind": "element",
+          "value": 4.2,
+          "element": "木",
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500751",
+          "petName": "莱朵斯"
+        },
+        {
+          "id": "pet:500537:u_atk:SSS",
+          "group": "pet:500537:u_atk",
+          "name": "柯瑞夏·丰收领域(领域友方攻%)",
+          "kind": "statPercent",
+          "value": 9.9,
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500537",
+          "petName": "柯瑞夏"
+        }
+      ],
+      "combinedExtraMarks": {
+        "木": 1
+      },
+      "metricsWithoutPets": {
+        "expNormal": 1888262.38,
+        "expBroken": 2133864.33,
+        "score7030": 1961942.96,
+        "dps7030": 140138.78,
+        "consumedMarks": {
+          "木": 2,
+          "风": 3
+        }
+      },
+      "metricsWithPets": {
+        "expNormal": 2671252.59,
+        "expBroken": 2938837.39,
+        "score7030": 2751528.03,
+        "dpsNormal": 190803.76,
+        "dpsBroken": 209916.96,
+        "dps7030": 196537.72,
+        "consumedMarks": {
+          "木": 3,
+          "风": 3
+        }
+      },
+      "petGainPct": 40.25,
+      "sPotentialRankStable": true,
+      "sPotentialNote": "S潜能排名完全稳定：第1名仍为「岚音花 + 莱朵斯 + 柯瑞夏」，S潜能70/30为2,724,531（+38.87%），较SSS潜能(2,751,528，+40.25%)仅小幅回落0.98%，零潜能翻转风险。",
+      "petUnlockedTopTeamVariant": null,
+      "v2PrimaryMetrics": {
+        "rotationId": "107001_v2_bloom4_closed_14_0s",
+        "cycleDurationSec": 14,
+        "metricsNoPet": {
+          "dur": 14,
+          "expNormal": 1888262.38,
+          "expBroken": 2133864.33,
+          "score7030": 1961942.96,
+          "dpsNormal": 134875.88,
+          "dpsBroken": 152418.88,
+          "dps7030": 140138.78,
+          "overloadSharePct": 86.99,
+          "consumedMarks": {
+            "木": 2,
+            "风": 3
+          },
+          "warnings": []
+        },
+        "metricsWithPets": {
+          "dur": 14,
+          "expNormal": 2671252.59,
+          "expBroken": 2938837.39,
+          "score7030": 2751528.03,
+          "dpsNormal": 190803.76,
+          "dpsBroken": 209916.96,
+          "dps7030": 196537.72,
+          "overloadSharePct": 89.98,
+          "consumedMarks": {
+            "木": 3,
+            "风": 3
+          },
+          "warnings": []
+        }
+      }
+    },
+    "108001": {
+      "heroId": "108001",
+      "heroName": "忒拉拉",
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101003",
+          "heroName": "寒悠悠",
+          "weaponName": "不熄的炎光",
+          "setName": "行旅磨锋(4)",
+          "soulName": "夜栖鸮语"
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "weaponName": "古木之谕",
+          "setName": "陷阵勇志(4)",
+          "soulName": "新生"
+        }
+      ],
+      "slots": [
+        {
+          "slotIdx": 0,
+          "slotRole": "主C",
+          "ownerHeroId": "108001",
+          "ownerHeroName": "忒拉拉",
+          "petId": "500125",
+          "petName": "岚音花",
+          "element": "风",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500125:t_ovl:SSS",
+              "group": "pet-trait:花灵",
+              "name": "岚音花·花灵(搭档超限强度+13%)",
+              "kind": "overloadPercent",
+              "value": 13,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500125",
+              "petName": "岚音花"
+            },
+            {
+              "id": "pet:500125:u_wind:SSS",
+              "group": "pet:500125:u_wind",
+              "name": "岚音花·风场(风伤3层)",
+              "kind": "element",
+              "value": 4.2,
+              "element": "风",
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500125",
+              "petName": "岚音花"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 6.22,
+          "reason": "花灵(搭档超限强度+13%) + 风场(风伤3层)。风系与超限核心主C宠，「花灵」给搭档+13%超限强度，风场叠3层全队+4.2%风伤。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 99.48,
+              "score7030": 2753231.97,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 2,
+              "petId": "500166",
+              "petName": "电音花",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 99.43,
+              "score7030": 2751893.7,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "花灵(搭档超限强度+13%)；+1雷印记；功能[产印记]。主C位仅吃通用「花灵」搭档超限强度+13%，无风场风伤故略逊岚音花；「雷音乐章」限自身外友方，切勿给雷C自身以外的定位误算。"
+            },
+            {
+              "rank": 3,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 98.34,
+              "score7030": 2721540.41,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 4,
+              "petId": "500185",
+              "petName": "森彩灵蝶",
+              "element": "风、光",
+              "stage": "超限体",
+              "retainPct": 98.32,
+              "score7030": 2721039.71,
+              "marks": {
+                "风": 1
+              },
+              "utilityTags": [
+                "破架势",
+                "产印记"
+              ],
+              "reason": "活性磷粉(搭档攻1层保守) + 幻惑之风(风搭档超限强度%)；+1风印记；功能[破架势/产印记]。"
+            },
+            {
+              "rank": 5,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 97.88,
+              "score7030": 2708832.57,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 1,
+          "slotRole": "队友1",
+          "ownerHeroId": "101003",
+          "ownerHeroName": "寒悠悠",
+          "petId": "500537",
+          "petName": "柯瑞夏",
+          "element": "木、光",
+          "stage": "超限体",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500537:u_atk:SSS",
+              "group": "pet:500537:u_atk",
+              "name": "柯瑞夏·丰收领域(领域友方攻%)",
+              "kind": "statPercent",
+              "value": 9.9,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500537",
+              "petName": "柯瑞夏"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 7.28,
+          "reason": "丰收领域(领域友方攻%)；功能[治疗/复活兜底]。超限体高基础生命撑起丰收领域全队+9.9%攻击，同时提供7.5s持续抬血与搭档濒死重整兜底。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 98.49,
+              "score7030": 2725889.56,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 2,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 97.37,
+              "score7030": 2694758.25,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 3,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 96.94,
+              "score7030": 2682894.77,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            },
+            {
+              "rank": 4,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 96.02,
+              "score7030": 2657346.48,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技(敌受全伤+4%)；+1雷印记；功能[产印记]。特技直给敌方+4%全易伤（16s）并稳定产1枚雷印记，是缺雷队伍的钥匙位。"
+            },
+            {
+              "rank": 5,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 95.89,
+              "score7030": 2653707.5,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 2,
+          "slotRole": "队友2",
+          "ownerHeroId": "107002",
+          "ownerHeroName": "米砂",
+          "petId": "500140",
+          "petName": "炎晶甲",
+          "element": "火、地",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500140:t_ovl:SSS",
+              "group": "pet-trait:蓄能结晶",
+              "name": "炎晶甲·蓄能结晶(全队超强4层保守)",
+              "kind": "overloadPercent",
+              "value": 5.2,
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500140",
+              "petName": "炎晶甲"
+            },
+            {
+              "id": "pet:500140:u_fovl:SSS",
+              "group": "pet:500140:u_fovl",
+              "name": "炎晶甲·特技(火友超强%)",
+              "kind": "overloadPercent",
+              "value": 8.3,
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500140",
+              "petName": "炎晶甲"
+            }
+          ],
+          "extraMarks": {
+            "火": 1
+          },
+          "soloContributionPct": 5.83,
+          "reason": "蓄能结晶(全队超强4层保守) + 特技(火友超强%)；+1火印记；功能[回能/产印记]。特质「蓄能结晶」全队+5.2%超限强度，特技专拐火属性友方+8.3%超限强度并产1火印记。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "retainPct": 99.85,
+              "score7030": 2763339.63,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。"
+            },
+            {
+              "rank": 2,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 98.7,
+              "score7030": 2731540.92,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 3,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 98.24,
+              "score7030": 2718816.62,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            },
+            {
+              "rank": 4,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 97.34,
+              "score7030": 2694057.83,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技(敌受全伤+4%)；+1雷印记；功能[产印记]。特技直给敌方+4%全易伤（16s）并稳定产1枚雷印记，是缺雷队伍的钥匙位。"
+            },
+            {
+              "rank": 5,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 97.02,
+              "score7030": 2685060.63,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。"
+            }
+          ]
+        }
+      ],
+      "combinedCustomBuffs": [
+        {
+          "id": "pet:500125:t_ovl:SSS",
+          "group": "pet-trait:花灵",
+          "name": "岚音花·花灵(搭档超限强度+13%)",
+          "kind": "overloadPercent",
+          "value": 13,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500125",
+          "petName": "岚音花"
+        },
+        {
+          "id": "pet:500125:u_wind:SSS",
+          "group": "pet:500125:u_wind",
+          "name": "岚音花·风场(风伤3层)",
+          "kind": "element",
+          "value": 4.2,
+          "element": "风",
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500125",
+          "petName": "岚音花"
+        },
+        {
+          "id": "pet:500537:u_atk:SSS",
+          "group": "pet:500537:u_atk",
+          "name": "柯瑞夏·丰收领域(领域友方攻%)",
+          "kind": "statPercent",
+          "value": 9.9,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500537",
+          "petName": "柯瑞夏"
+        },
+        {
+          "id": "pet:500140:t_ovl:SSS",
+          "group": "pet-trait:蓄能结晶",
+          "name": "炎晶甲·蓄能结晶(全队超强4层保守)",
+          "kind": "overloadPercent",
+          "value": 5.2,
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500140",
+          "petName": "炎晶甲"
+        },
+        {
+          "id": "pet:500140:u_fovl:SSS",
+          "group": "pet:500140:u_fovl",
+          "name": "炎晶甲·特技(火友超强%)",
+          "kind": "overloadPercent",
+          "value": 8.3,
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500140",
+          "petName": "炎晶甲"
+        }
+      ],
+      "combinedExtraMarks": {
+        "火": 1
+      },
+      "metricsWithoutPets": {
+        "expNormal": 2199493.08,
+        "expBroken": 2493111.58,
+        "score7030": 2287578.63,
+        "dps7030": 113246.47,
+        "consumedMarks": {
+          "火": 4,
+          "风": 2
+        }
+      },
+      "metricsWithPets": {
+        "expNormal": 2672967.38,
+        "expBroken": 2988286.55,
+        "score7030": 2767563.13,
+        "dpsNormal": 132325.12,
+        "dpsBroken": 147934.98,
+        "dps7030": 137008.08,
+        "consumedMarks": {
+          "火": 4,
+          "风": 2
+        }
+      },
+      "petGainPct": 20.98,
+      "sPotentialRankStable": false,
+      "sPotentialNote": "S潜能排名发生微弱翻转：在20.2s基线下，SSS潜能「岚音花+柯瑞夏+炎晶甲」(2,767,563)为第1，但在S潜能下「流光烬灭星喵」(2,737,191，+19.65%)微弱反超「炎晶甲」(2,727,928，+19.25%)约0.34%；在17.4s v2Primary下同样如此（星喵S 3,543,074 vs 炎晶甲S 3,542,812）。由于两者差距不足0.4%，且炎晶甲长线蓄能结晶可从4层叠至10层(+13%超强)，SSS/长线仍首推炎晶甲，低潜能或短线缺回能可用星喵平替。",
+      "petUnlockedTopTeamVariant": null,
+      "v2PrimaryMetrics": {
+        "rotationId": "108001_v2_6fire_cutAtR_17_4s",
+        "cycleDurationSec": 17.4,
+        "metricsNoPet": {
+          "dur": 17.4,
+          "expNormal": 2878101.91,
+          "expBroken": 3123640.66,
+          "score7030": 2951763.54,
+          "dpsNormal": 165408.16,
+          "dpsBroken": 179519.58,
+          "dps7030": 169641.58,
+          "overloadSharePct": 91.47,
+          "consumedMarks": {
+            "火": 6,
+            "风": 2
+          },
+          "warnings": []
+        },
+        "metricsWithPets": {
+          "dur": 17.4,
+          "expNormal": 3515308.18,
+          "expBroken": 3779101.21,
+          "score7030": 3594446.09,
+          "dpsNormal": 202029.21,
+          "dpsBroken": 217189.72,
+          "dps7030": 206577.36,
+          "overloadSharePct": 92.5,
+          "consumedMarks": {
+            "火": 6,
+            "风": 2
+          },
+          "warnings": []
+        }
+      }
+    },
+    "109001": {
+      "heroId": "109001",
+      "heroName": "末音",
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "weaponName": "无光低语",
+          "setName": "行旅磨锋(4)",
+          "soulName": "一梦千约"
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "weaponName": "古木之谕",
+          "setName": "摧锋(4)",
+          "soulName": "新生"
+        }
+      ],
+      "slots": [
+        {
+          "slotIdx": 0,
+          "slotRole": "主C",
+          "ownerHeroId": "109001",
+          "ownerHeroName": "末音",
+          "petId": "500070",
+          "petName": "电锯螳",
+          "element": "雷、光",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500070:t_elec:SSS",
+              "group": "pet:500070:t_elec",
+              "name": "电锯螳·导电体(雷友雷伤+14%)",
+              "kind": "element",
+              "value": 14,
+              "element": "雷",
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500070",
+              "petName": "电锯螳"
+            },
+            {
+              "id": "pet:500070:u_oc:SSS",
+              "group": "pet:500070:u_oc",
+              "name": "电锯螳·特技(雷搭档超限会心%)",
+              "kind": "overloadCrit",
+              "value": 5.9,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500070",
+              "petName": "电锯螳"
+            }
+          ],
+          "extraMarks": {
+            "雷": 1
+          },
+          "soloContributionPct": 22.04,
+          "reason": "导电体(雷友雷伤+14%) + 特技(雷搭档超限会心%)；+1雷印记；功能[产印记]。雷属性核心搭档，兼顾全队雷伤+14%、主C超限会心+5.9%与入场即给的1枚雷印记。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500166",
+              "petName": "电音花",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 99.43,
+              "score7030": 3182408,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "花灵(搭档超限强度+13%)；+1雷印记；功能[产印记]。主C位仅吃通用「花灵」搭档超限强度+13%，无风场风伤故略逊岚音花；「雷音乐章」限自身外友方，切勿给雷C自身以外的定位误算。"
+            },
+            {
+              "rank": 2,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 95.7,
+              "score7030": 3063005.72,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技(敌受全伤+4%)；+1雷印记；功能[产印记]。特技直给敌方+4%全易伤（16s）并稳定产1枚雷印记，是缺雷队伍的钥匙位。"
+            },
+            {
+              "rank": 3,
+              "petId": "500131",
+              "petName": "环影猴",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 93.19,
+              "score7030": 2982687.16,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "+1雷印记；功能[产印记]。"
+            },
+            {
+              "rank": 4,
+              "petId": "500125",
+              "petName": "岚音花",
+              "element": "风",
+              "stage": "成熟期",
+              "retainPct": 87.47,
+              "score7030": 2799581.71,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "花灵(搭档超限强度+13%) + 风场(风伤3层)。风系与超限核心主C宠，「花灵」给搭档+13%超限强度，风场叠3层全队+4.2%风伤。"
+            },
+            {
+              "rank": 5,
+              "petId": "500185",
+              "petName": "森彩灵蝶",
+              "element": "风、光",
+              "stage": "超限体",
+              "retainPct": 85.87,
+              "score7030": 2748276.97,
+              "marks": {
+                "风": 1
+              },
+              "utilityTags": [
+                "破架势",
+                "产印记"
+              ],
+              "reason": "活性磷粉(搭档攻1层保守) + 幻惑之风(风搭档超限强度%)；+1风印记；功能[破架势/产印记]。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 1,
+          "slotRole": "队友1",
+          "ownerHeroId": "101014",
+          "ownerHeroName": "兰香子",
+          "petId": "500537",
+          "petName": "柯瑞夏",
+          "element": "木、光",
+          "stage": "超限体",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500537:u_atk:SSS",
+              "group": "pet:500537:u_atk",
+              "name": "柯瑞夏·丰收领域(领域友方攻%)",
+              "kind": "statPercent",
+              "value": 9.9,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500537",
+              "petName": "柯瑞夏"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 7.3,
+          "reason": "丰收领域(领域友方攻%)；功能[治疗/复活兜底]。超限体高基础生命撑起丰收领域全队+9.9%攻击，同时提供7.5s持续抬血与搭档濒死重整兜底。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 97.09,
+              "score7030": 3107374.87,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 2,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 96.1,
+              "score7030": 3075731.51,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            },
+            {
+              "rank": 3,
+              "petId": "500140",
+              "petName": "炎晶甲",
+              "element": "火、地",
+              "stage": "成熟期",
+              "retainPct": 96.07,
+              "score7030": 3074705.81,
+              "marks": {
+                "火": 1
+              },
+              "utilityTags": [
+                "回能",
+                "产印记"
+              ],
+              "reason": "蓄能结晶(全队超强4层保守) + 特技(火友超强%)；+1火印记；功能[回能/产印记]。特质「蓄能结晶」全队+5.2%超限强度，特技专拐火属性友方+8.3%超限强度并产1火印记。"
+            },
+            {
+              "rank": 4,
+              "petId": "500231",
+              "petName": "铁鬃霸主",
+              "element": "雷、地",
+              "stage": "超限体",
+              "retainPct": 96.05,
+              "score7030": 3073995.92,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "霸主奔袭(全队雷伤)。"
+            },
+            {
+              "rank": 5,
+              "petId": "500206",
+              "petName": "驮驮龙",
+              "element": "光",
+              "stage": "成熟期",
+              "retainPct": 95.88,
+              "score7030": 3068533.16,
+              "marks": {
+                "光": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "折光表皮(全队光超限+22%) + 特技(全队攻%)；+1光印记；功能[产印记]。特质「折光表皮」直给全队光超限+22%，特技全队+3.9%攻击并产1光印记，是光超限唯一质变拐。"
+            }
+          ]
+        },
+        {
+          "slotIdx": 2,
+          "slotRole": "队友2",
+          "ownerHeroId": "107002",
+          "ownerHeroName": "米砂",
+          "petId": "500753",
+          "petName": "流光烬灭星喵",
+          "element": "暗、火",
+          "stage": "成熟期",
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500753:u_def:SSS",
+              "group": "pet:500753:u_def",
+              "name": "流光烬灭星喵·烬灭(单轮6层保守-9.6%防)",
+              "kind": "defenseReduction",
+              "value": 9.6,
+              "scope": "enemy",
+              "slotSource": "teammate2",
+              "petId": "500753",
+              "petName": "流光烬灭星喵"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 5.06,
+          "reason": "烬灭(单轮6层保守-9.6%防)；功能[回能]。特技首轮6弹保守叠-9.6%减防（20s+暖机至12弹满-16%减防），泛用乘区极高且跨属性通吃。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 99.16,
+              "score7030": 3173620.91,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 萝冠之息(全队暴击)；+1木印记；功能[产印记]。共享「华贵皮毛」双6.5%双暴超限拐，特技另给全队+5.7%暴击率与+1木印记。"
+            },
+            {
+              "rank": 2,
+              "petId": "500751",
+              "petName": "莱朵斯",
+              "element": "木",
+              "stage": "成熟期",
+              "retainPct": 98.15,
+              "score7030": 3141304.56,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "驱散/免疫",
+                "产印记"
+              ],
+              "reason": "华贵皮毛(暴伤) + 华贵皮毛(超限会心) + 特技(全队木伤)；+1木印记；功能[驱散/免疫/产印记]。特质「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心，特技+4.2%木伤+1木印记并附带驱散持续伤害。"
+            },
+            {
+              "rank": 3,
+              "petId": "500231",
+              "petName": "铁鬃霸主",
+              "element": "雷、地",
+              "stage": "超限体",
+              "retainPct": 98.09,
+              "score7030": 3139516.33,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "霸主奔袭(全队雷伤)。"
+            },
+            {
+              "rank": 4,
+              "petId": "500140",
+              "petName": "炎晶甲",
+              "element": "火、地",
+              "stage": "成熟期",
+              "retainPct": 98.09,
+              "score7030": 3139448.82,
+              "marks": {
+                "火": 1
+              },
+              "utilityTags": [
+                "回能",
+                "产印记"
+              ],
+              "reason": "蓄能结晶(全队超强4层保守) + 特技(火友超强%)；+1火印记；功能[回能/产印记]。特质「蓄能结晶」全队+5.2%超限强度，特技专拐火属性友方+8.3%超限强度并产1火印记。"
+            },
+            {
+              "rank": 5,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "retainPct": 97.79,
+              "score7030": 3129800.32,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技(敌受全伤+4%)；+1雷印记；功能[产印记]。特技直给敌方+4%全易伤（16s）并稳定产1枚雷印记，是缺雷队伍的钥匙位。"
+            }
+          ]
+        }
+      ],
+      "combinedCustomBuffs": [
+        {
+          "id": "pet:500070:t_elec:SSS",
+          "group": "pet:500070:t_elec",
+          "name": "电锯螳·导电体(雷友雷伤+14%)",
+          "kind": "element",
+          "value": 14,
+          "element": "雷",
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500070",
+          "petName": "电锯螳"
+        },
+        {
+          "id": "pet:500070:u_oc:SSS",
+          "group": "pet:500070:u_oc",
+          "name": "电锯螳·特技(雷搭档超限会心%)",
+          "kind": "overloadCrit",
+          "value": 5.9,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500070",
+          "petName": "电锯螳"
+        },
+        {
+          "id": "pet:500537:u_atk:SSS",
+          "group": "pet:500537:u_atk",
+          "name": "柯瑞夏·丰收领域(领域友方攻%)",
+          "kind": "statPercent",
+          "value": 9.9,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500537",
+          "petName": "柯瑞夏"
+        },
+        {
+          "id": "pet:500753:u_def:SSS",
+          "group": "pet:500753:u_def",
+          "name": "流光烬灭星喵·烬灭(单轮6层保守-9.6%防)",
+          "kind": "defenseReduction",
+          "value": 9.6,
+          "scope": "enemy",
+          "slotSource": "teammate2",
+          "petId": "500753",
+          "petName": "流光烬灭星喵"
+        }
+      ],
+      "combinedExtraMarks": {
+        "雷": 1
+      },
+      "metricsWithoutPets": {
+        "expNormal": 2114608.5,
+        "expBroken": 2820396.65,
+        "score7030": 2326344.94,
+        "dps7030": 125072.31,
+        "consumedMarks": {
+          "雷": 3,
+          "风": 2
+        }
+      },
+      "metricsWithPets": {
+        "expNormal": 2948715.37,
+        "expBroken": 3788073.35,
+        "score7030": 3200522.76,
+        "dpsNormal": 158533.08,
+        "dpsBroken": 203659.86,
+        "dps7030": 172071.12,
+        "consumedMarks": {
+          "雷": 4,
+          "风": 2
+        }
+      },
+      "petGainPct": 37.58,
+      "sPotentialRankStable": true,
+      "sPotentialNote": "S潜能排名完全稳定：第1名仍为「电锯螳 + 柯瑞夏 + 流光烬灭星喵」，S潜能70/30为3,158,835（+35.79%），较SSS潜能(3,200,523，+37.58%)仅小幅回落1.30%，零潜能翻转风险。",
+      "petUnlockedTopTeamVariant": null,
+      "v2PrimaryMetrics": {
+        "rotationId": "109001_v2_legal_zero_carryover_18_6s",
+        "cycleDurationSec": 18.6,
+        "metricsNoPet": {
+          "dur": 18.6,
+          "expNormal": 2114608.5,
+          "expBroken": 2820396.65,
+          "score7030": 2326344.94,
+          "dpsNormal": 113688.63,
+          "dpsBroken": 151634.23,
+          "dps7030": 125072.31,
+          "overloadSharePct": 66.62,
+          "consumedMarks": {
+            "雷": 3,
+            "风": 2
+          },
+          "warnings": []
+        },
+        "metricsWithPets": {
+          "dur": 18.6,
+          "expNormal": 2948715.37,
+          "expBroken": 3788073.35,
+          "score7030": 3200522.76,
+          "dpsNormal": 158533.08,
+          "dpsBroken": 203659.86,
+          "dps7030": 172071.12,
+          "overloadSharePct": 71.53,
+          "consumedMarks": {
+            "雷": 4,
+            "风": 2
+          },
+          "warnings": []
+        }
+      }
+    },
+    "109002": {
+      "heroId": "109002",
+      "heroName": "夏儿",
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "weaponId": "1468911",
+          "weaponName": "无光低语",
+          "setId": "11",
+          "setName": "行旅磨锋",
+          "soulId": "10083",
+          "soulName": "一梦千约"
+        },
+        {
+          "slot": 2,
+          "heroId": "108002",
+          "heroName": "璐璐卡",
+          "weaponId": "1469211",
+          "weaponName": "潮汐圣典",
+          "setId": "13",
+          "setName": "摧锋",
+          "soulId": "10032",
+          "soulName": "唤灵"
+        }
+      ],
+      "slots": [
+        {
+          "slotIdx": 0,
+          "slotRole": "mainC",
+          "ownerHeroId": "109002",
+          "ownerHeroName": "夏儿",
+          "petId": "500933",
+          "petName": "黄羽阿尔比",
+          "element": "光",
+          "stage": "成熟期",
+          "ultCooldownSec": 18,
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500933:u_light:SSS",
+              "group": "pet:500933:u_light",
+              "name": "黄羽阿尔比·灵光狂闪(搭档光伤+15%)",
+              "kind": "element",
+              "value": 15,
+              "element": "光",
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500933",
+              "petName": "黄羽阿尔比"
+            },
+            {
+              "id": "pet:500933:u_cd:SSS",
+              "group": "pet:500933:u_cd",
+              "name": "黄羽阿尔比·灵光狂闪(搭档暴伤+15%)",
+              "kind": "critDamage",
+              "value": 15,
+              "scope": "team",
+              "slotSource": "mainC",
+              "petId": "500933",
+              "petName": "黄羽阿尔比"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 9.45,
+          "withoutThisSlotScore": 4735160.96,
+          "reason": "「灵光狂闪」（16s）赋予搭档光伤+15%与暴伤+15%（SSS/S无衰减）。夏儿入场踏波、E旋光、两发1365%投枪与3032%星决技全部为光属性伤害（光伤占比超95%），吃满光伤+暴伤双核心乘区，单槽边际贡献+9.45%。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500537",
+              "petName": "柯瑞夏",
+              "element": "木、光",
+              "stage": "超限体",
+              "score7030": 5046439.91,
+              "retainPct": 97.37,
+              "vsZeroPct": 27.3,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "复活兜底"
+              ],
+              "reason": "特技「丰收领域」(24s CD)持续7.5s提供领域友方攻击+9.9%（S为8.7%）与每0.5s群奶，特性「黄金永恒」提供每场1次搭档阵亡复活并恢复30%生命兜底；功能标签：治疗、复活兜底"
+            },
+            {
+              "rank": 2,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "score7030": 5029214.48,
+              "retainPct": 97.04,
+              "vsZeroPct": 26.86,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心（15s），「萝冠之息」全队+5.7%暴击率（16s）并产1木印记，SSS与S潜能数值零衰减；功能标签：产印记"
+            },
+            {
+              "rank": 3,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "score7030": 5002080.04,
+              "retainPct": 96.51,
+              "vsZeroPct": 26.18,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "特技「流光烬灭」(18s CD)发射6枚星光弹保守叠6层「烬灭」降敌方防御-9.6%（长线暖机12弹可达满层-16%），属全队独立减防乘区且SSS与S潜能不衰减；功能标签：回能"
+            },
+            {
+              "rank": 4,
+              "petId": "500309",
+              "petName": "洛伊莱",
+              "element": "光",
+              "stage": "成熟期",
+              "score7030": 4969739.69,
+              "retainPct": 95.89,
+              "vsZeroPct": 25.36,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "「神圣惩戒」10层使敌方受光属性伤害+14%（24s），SSS与S潜能不衰减；对夏儿/佩佩光属性占比高的技能组收益直接"
+            },
+            {
+              "rank": 5,
+              "petId": "500056",
+              "petName": "风翼狮鹫",
+              "element": "风、光",
+              "stage": "成熟期",
+              "score7030": 4917934.63,
+              "retainPct": 94.89,
+              "vsZeroPct": 24.06,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "生效Buff：风翼狮鹫·风压(搭档风伤+9%)(9%) + 风翼狮鹫·特技(搭档暴击+5%)(5%)；功能标签：回能"
+            }
+          ]
+        },
+        {
+          "slotIdx": 1,
+          "slotRole": "teammate1",
+          "ownerHeroId": "101014",
+          "ownerHeroName": "兰香子",
+          "petId": "500558",
+          "petName": "黑白无安",
+          "element": "暗",
+          "stage": "成熟期",
+          "ultCooldownSec": 24,
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500558:t_cr:SSS",
+              "group": "pet:500558:t_cr",
+              "name": "黑白无安·幽火(全队暴击+9.5%)",
+              "kind": "critRate",
+              "value": 9.5,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500558",
+              "petName": "黑白无安"
+            },
+            {
+              "id": "pet:500558:u_cd:SSS",
+              "group": "pet:500558:u_cd",
+              "name": "黑白无安·特技(全队暴伤)",
+              "kind": "critDamage",
+              "value": 7.2,
+              "scope": "team",
+              "slotSource": "teammate1",
+              "petId": "500558",
+              "petName": "黑白无安"
+            }
+          ],
+          "extraMarks": {
+            "暗": 1
+          },
+          "soloContributionPct": 10.14,
+          "withoutThisSlotScore": 4705692.74,
+          "reason": "「幽火」常驻全队暴击+9.5% +「摄灵领域」全队暴伤+7.2%（S为+5.3%，16s）+1暗印记，直接补足夏儿（藏锋4+破晓之光）对高暴击与高暴伤的双重渴求，单槽边际贡献+10.14%居全队最高。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500537",
+              "petName": "柯瑞夏",
+              "element": "木、光",
+              "stage": "超限体",
+              "score7030": 5015031.7,
+              "retainPct": 96.76,
+              "vsZeroPct": 26.51,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "复活兜底"
+              ],
+              "reason": "特技「丰收领域」(24s CD)持续7.5s提供领域友方攻击+9.9%（S为8.7%）与每0.5s群奶，特性「黄金永恒」提供每场1次搭档阵亡复活并恢复30%生命兜底；功能标签：治疗、复活兜底"
+            },
+            {
+              "rank": 2,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "score7030": 5012471.13,
+              "retainPct": 96.72,
+              "vsZeroPct": 26.44,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心（15s），「萝冠之息」全队+5.7%暴击率（16s）并产1木印记，SSS与S潜能数值零衰减；功能标签：产印记"
+            },
+            {
+              "rank": 3,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "score7030": 4970943.33,
+              "retainPct": 95.91,
+              "vsZeroPct": 25.39,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "特技「流光烬灭」(18s CD)发射6枚星光弹保守叠6层「烬灭」降敌方防御-9.6%（长线暖机12弹可达满层-16%），属全队独立减防乘区且SSS与S潜能不衰减；功能标签：回能"
+            },
+            {
+              "rank": 4,
+              "petId": "500309",
+              "petName": "洛伊莱",
+              "element": "光",
+              "stage": "成熟期",
+              "score7030": 4927369.58,
+              "retainPct": 95.07,
+              "vsZeroPct": 24.3,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "「神圣惩戒」10层使敌方受光属性伤害+14%（24s），SSS与S潜能不衰减；对夏儿/佩佩光属性占比高的技能组收益直接"
+            },
+            {
+              "rank": 5,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "score7030": 4834265.81,
+              "retainPct": 93.28,
+              "vsZeroPct": 21.95,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技「雷霆闪击」施加4%全伤易伤（16s）并产1雷印记，SSS与S潜能不衰减；功能标签：产印记"
+            }
+          ]
+        },
+        {
+          "slotIdx": 2,
+          "slotRole": "teammate2",
+          "ownerHeroId": "108002",
+          "ownerHeroName": "璐璐卡",
+          "petId": "500364",
+          "petName": "阿玛尔蒂亚",
+          "element": "水、光",
+          "stage": "超限体",
+          "ultCooldownSec": 18,
+          "appliedCustomBuffs": [
+            {
+              "id": "pet:500364:t_w:SSS",
+              "group": "pet:500364:t_w",
+              "name": "阿玛尔蒂亚·层浪(水友增伤5层保守+3.5%)",
+              "kind": "element",
+              "value": 3.5,
+              "element": "水",
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500364",
+              "petName": "阿玛尔蒂亚"
+            },
+            {
+              "id": "pet:500364:t_l:SSS",
+              "group": "pet:500364:t_l",
+              "name": "阿玛尔蒂亚·层浪(光友增伤5层保守+3.5%)",
+              "kind": "element",
+              "value": 3.5,
+              "element": "光",
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500364",
+              "petName": "阿玛尔蒂亚"
+            },
+            {
+              "id": "pet:500364:u_w:SSS",
+              "group": "pet:500364:u_w",
+              "name": "阿玛尔蒂亚·辉光甘泉(全队水伤%)",
+              "kind": "element",
+              "value": 17.4,
+              "element": "水",
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500364",
+              "petName": "阿玛尔蒂亚"
+            },
+            {
+              "id": "pet:500364:u_l:SSS",
+              "group": "pet:500364:u_l",
+              "name": "阿玛尔蒂亚·辉光甘泉(全队光伤%)",
+              "kind": "element",
+              "value": 17.4,
+              "element": "光",
+              "scope": "team",
+              "slotSource": "teammate2",
+              "petId": "500364",
+              "petName": "阿玛尔蒂亚"
+            }
+          ],
+          "extraMarks": {},
+          "soloContributionPct": 8.02,
+          "withoutThisSlotScore": 4797768.92,
+          "reason": "夏儿是全游罕见的水+光双属性主C（普攻水伤、技能/投枪/大招光伤），完美契合水/光超限体阿玛尔蒂亚的「层浪」（+3.5%水/光伤）与「辉光甘泉」（+17.4%水/光伤，S为+15.3%），水光双乘区合计+20.9%增伤并附带全队群奶与裂伤/中毒免疫，单槽贡献+8.02%击败所有攻击/暴击/减防替补。",
+          "substitutes": [
+            {
+              "rank": 1,
+              "petId": "500537",
+              "petName": "柯瑞夏",
+              "element": "木、光",
+              "stage": "超限体",
+              "score7030": 5113164.58,
+              "retainPct": 98.66,
+              "vsZeroPct": 28.98,
+              "marks": {},
+              "utilityTags": [
+                "治疗",
+                "复活兜底"
+              ],
+              "reason": "特技「丰收领域」(24s CD)持续7.5s提供领域友方攻击+9.9%（S为8.7%）与每0.5s群奶，特性「黄金永恒」提供每场1次搭档阵亡复活并恢复30%生命兜底；功能标签：治疗、复活兜底"
+            },
+            {
+              "rank": 2,
+              "petId": "500260",
+              "petName": "萝冠灵狐",
+              "element": "木",
+              "stage": "成熟期",
+              "score7030": 5095558.42,
+              "retainPct": 98.32,
+              "vsZeroPct": 28.54,
+              "marks": {
+                "木": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "「华贵皮毛」全队+6.5%暴伤与+6.5%超限会心（15s），「萝冠之息」全队+5.7%暴击率（16s）并产1木印记，SSS与S潜能数值零衰减；功能标签：产印记"
+            },
+            {
+              "rank": 3,
+              "petId": "500753",
+              "petName": "流光烬灭星喵",
+              "element": "暗、火",
+              "stage": "成熟期",
+              "score7030": 5068209.24,
+              "retainPct": 97.79,
+              "vsZeroPct": 27.85,
+              "marks": {},
+              "utilityTags": [
+                "回能"
+              ],
+              "reason": "特技「流光烬灭」(18s CD)发射6枚星光弹保守叠6层「烬灭」降敌方防御-9.6%（长线暖机12弹可达满层-16%），属全队独立减防乘区且SSS与S潜能不衰减；功能标签：回能"
+            },
+            {
+              "rank": 4,
+              "petId": "500309",
+              "petName": "洛伊莱",
+              "element": "光",
+              "stage": "成熟期",
+              "score7030": 5041568.92,
+              "retainPct": 97.28,
+              "vsZeroPct": 27.18,
+              "marks": {},
+              "utilityTags": [],
+              "reason": "「神圣惩戒」10层使敌方受光属性伤害+14%（24s），SSS与S潜能不衰减；对夏儿/佩佩光属性占比高的技能组收益直接"
+            },
+            {
+              "rank": 5,
+              "petId": "500168",
+              "petName": "霆羽兽",
+              "element": "雷",
+              "stage": "成熟期",
+              "score7030": 4928348.18,
+              "retainPct": 95.09,
+              "vsZeroPct": 24.32,
+              "marks": {
+                "雷": 1
+              },
+              "utilityTags": [
+                "产印记"
+              ],
+              "reason": "特技「雷霆闪击」施加4%全伤易伤（16s）并产1雷印记，SSS与S潜能不衰减；功能标签：产印记"
+            }
+          ]
+        }
+      ],
+      "combinedCustomBuffs": [
+        {
+          "id": "pet:500933:u_light:SSS",
+          "group": "pet:500933:u_light",
+          "name": "黄羽阿尔比·灵光狂闪(搭档光伤+15%)",
+          "kind": "element",
+          "value": 15,
+          "element": "光",
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500933",
+          "petName": "黄羽阿尔比"
+        },
+        {
+          "id": "pet:500933:u_cd:SSS",
+          "group": "pet:500933:u_cd",
+          "name": "黄羽阿尔比·灵光狂闪(搭档暴伤+15%)",
+          "kind": "critDamage",
+          "value": 15,
+          "scope": "team",
+          "slotSource": "mainC",
+          "petId": "500933",
+          "petName": "黄羽阿尔比"
+        },
+        {
+          "id": "pet:500558:t_cr:SSS",
+          "group": "pet:500558:t_cr",
+          "name": "黑白无安·幽火(全队暴击+9.5%)",
+          "kind": "critRate",
+          "value": 9.5,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500558",
+          "petName": "黑白无安"
+        },
+        {
+          "id": "pet:500558:u_cd:SSS",
+          "group": "pet:500558:u_cd",
+          "name": "黑白无安·特技(全队暴伤)",
+          "kind": "critDamage",
+          "value": 7.2,
+          "scope": "team",
+          "slotSource": "teammate1",
+          "petId": "500558",
+          "petName": "黑白无安"
+        },
+        {
+          "id": "pet:500364:t_w:SSS",
+          "group": "pet:500364:t_w",
+          "name": "阿玛尔蒂亚·层浪(水友增伤5层保守+3.5%)",
+          "kind": "element",
+          "value": 3.5,
+          "element": "水",
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500364",
+          "petName": "阿玛尔蒂亚"
+        },
+        {
+          "id": "pet:500364:t_l:SSS",
+          "group": "pet:500364:t_l",
+          "name": "阿玛尔蒂亚·层浪(光友增伤5层保守+3.5%)",
+          "kind": "element",
+          "value": 3.5,
+          "element": "光",
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500364",
+          "petName": "阿玛尔蒂亚"
+        },
+        {
+          "id": "pet:500364:u_w:SSS",
+          "group": "pet:500364:u_w",
+          "name": "阿玛尔蒂亚·辉光甘泉(全队水伤%)",
+          "kind": "element",
+          "value": 17.4,
+          "element": "水",
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500364",
+          "petName": "阿玛尔蒂亚"
+        },
+        {
+          "id": "pet:500364:u_l:SSS",
+          "group": "pet:500364:u_l",
+          "name": "阿玛尔蒂亚·辉光甘泉(全队光伤%)",
+          "kind": "element",
+          "value": 17.4,
+          "element": "光",
+          "scope": "team",
+          "slotSource": "teammate2",
+          "petId": "500364",
+          "petName": "阿玛尔蒂亚"
+        }
+      ],
+      "combinedExtraMarks": {
+        "暗": 1
+      },
+      "metricsWithoutPets": {
+        "score7030": 3964245.28,
+        "expNormal": 3049421.33,
+        "expBroken": 6098834.47,
+        "dpsNormal": 254118.44,
+        "dpsBroken": 508236.21,
+        "dps7030": 330353.77
+      },
+      "metricsWithPets": {
+        "score7030": 5182700.69,
+        "expNormal": 3986693.11,
+        "expBroken": 7973385.03,
+        "dpsNormal": 332224.42583333334,
+        "dpsBroken": 664448.7525000001,
+        "dps7030": 431891.72,
+        "score7030_S": 5119344.85
+      },
+      "petGainPct": 30.74,
+      "petGainPct_S": 29.14,
+      "sPotentialRankStable": true,
+      "sPotentialNote": "S潜能下「黄羽阿尔比+黑白无安+阿玛尔蒂亚」总分5,119,344.85（较无宠+29.14%），稳居全组合第1（领先S第2名「黄羽阿尔比+黑白无安+萝冠灵狐」5,071,130.27约+0.95%）。S潜能下「萝冠灵狐」（+6.5%暴伤/+5.7%暴击，数值不随潜能衰减）会反超「柯瑞夏」（5,050,590.53）升至组合第2。",
+      "petUnlockedTopTeamVariant": null,
+      "v2PrimaryMetrics": {
+        "rotationId": "109002_v2_primary_12_0s",
+        "cycleDurationSec": 12,
+        "metricsNoPet": {
+          "expNormal": 3049421.33,
+          "expBroken": 6098834.47,
+          "score7030": 3964245.28,
+          "dpsNormal": 254118.44,
+          "dpsBroken": 508236.21,
+          "dps7030": 330353.77
+        },
+        "metricsWithPets": {
+          "expNormal": 3986693.11,
+          "expBroken": 7973385.03,
+          "score7030": 5182700.69,
+          "dpsNormal": 332224.43,
+          "dpsBroken": 664448.75,
+          "dps7030": 431891.72
+        }
+      }
+    }
+  }
+}

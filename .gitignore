@@ -1,0 +1,22 @@
+# 本地离线 WIKI 与用户本地路径配置（严禁提交游戏静态站资源与本机路径）
+wiki/
+wiki.local.json
+
+# 流水线运行生成的报告与中间产物（仅保留 4 份核心基准配置 JSON）
+output/
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 中间清洗与候选计算产物（可由流水线脚本重新生成）
+data/cleaned_*.json
+data/cleaned_*.md
+data/*_candidates.json
+data/*_part*.json
+data/*_part*.md
+data/pet_buff_catalog.json
+data/grades_0to6.json
+data/combos_part*.md
+data/review_part*.md
+data/stage3_part*.md

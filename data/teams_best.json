@@ -1,0 +1,1815 @@
+{
+  "version": "stage2_v1",
+  "generatedAt": "2026-11-30T12:10:36.540Z",
+  "ruleMode": "3217420",
+  "baseline": {
+    "character": "Lv.100 满临阶 满技能 满好感 0弦",
+    "equipment": "Lv.15 6星 传奇",
+    "soul": "Lv.100 满突破 0精为主口径(附4精对照)",
+    "enemy": "Lv.100 标准木桩 DEF=1000",
+    "setRule": "口径A：2+2 严格 > 4件套 +5% 时采用 2+2，否则一律 4件套",
+    "teamScoreRule": "常态70% + 破架势30%",
+    "rubyExtraMechanism": "红宝石星携技消耗1枚雷印记时，实际可触发天赋「以心燃焰」获得12发弹药（技能文本未明写）"
+  },
+  "equipReviews": {
+    "101008": {
+      "heroId": "101008",
+      "heroName": "佩佩",
+      "profession": "爆发",
+      "selectedType": "2+2",
+      "setLabel": "藏锋破势(2)+昂扬巡礼(2)",
+      "weaponId": "1468211",
+      "weaponName": "峰折川断",
+      "armorSlotIds": [
+        "1462511",
+        "1462611",
+        "1461911",
+        "1462211"
+      ],
+      "soulId": "10021",
+      "soulName": "修行中",
+      "expectedG0": 755712.84,
+      "dpsG0": 75571.284,
+      "diff22vs4pcPct": 10.37,
+      "notes": "常态(+10.37%)与破架势(+5.52%, 1511430.64 vs 1432425.88)下2+2均严格超过+5%阈值；10021修行中地伤/光伤双条件全吃满，0精755712.84/满精850631.4均居第一。"
+    },
+    "101010": {
+      "heroId": "101010",
+      "heroName": "涂山小玉",
+      "profession": "猛攻",
+      "selectedType": "4pc",
+      "setLabel": "长空协奏(4)",
+      "weaponId": "1468611",
+      "weaponName": "云啸风吟",
+      "armorSlotIds": [
+        "1460111",
+        "1460211",
+        "1460511",
+        "1460811"
+      ],
+      "soulId": "10122",
+      "soulName": "花之舞",
+      "expectedG0": 1659278.15,
+      "dpsG0": 102424.58,
+      "diff22vs4pcPct": -3.02
+    },
+    "103002": {
+      "heroId": "103002",
+      "heroName": "红宝石",
+      "profession": "猛攻",
+      "selectedType": "4pc",
+      "setLabel": "藏锋破势(4)",
+      "weaponId": "1468111",
+      "weaponName": "旷野烈阳",
+      "armorSlotIds": [
+        "1461711",
+        "1461811",
+        "1462111",
+        "1462411"
+      ],
+      "soulId": "10154",
+      "soulName": "月下秘仪",
+      "expectedG0": 1096279.57,
+      "dpsG0": 55648.71,
+      "diff22vs4pcPct": 0.06,
+      "ruby3MagVariant": {
+        "rotationId": "103002_entry_thunder_3mag",
+        "cycleDurationSec": 19.5,
+        "expectedG0": 1319145.82,
+        "dpsG0": 67648.5,
+        "diff22vs4pcPct": 0.01,
+        "dpsGainPct": 21.56
+      }
+    },
+    "107001": {
+      "heroId": "107001",
+      "heroName": "西芙莉雅",
+      "profession": "猛攻",
+      "selectedType": "4pc",
+      "setLabel": "长空协奏(4)",
+      "weaponId": "1468611",
+      "weaponName": "云啸风吟",
+      "armorSlotIds": [
+        "1460111",
+        "1460211",
+        "1460511",
+        "1460811"
+      ],
+      "soulId": "10122",
+      "soulName": "花之舞",
+      "expectedG0": 642624.13,
+      "dpsG0": 45901.72,
+      "diff22vs4pcPct": 2.05
+    },
+    "107003": {
+      "heroId": "107003",
+      "heroName": "阿比",
+      "profession": "破坏",
+      "selectedType": "2+2",
+      "setLabel": "行旅磨锋(2)+隙间锐影(2)",
+      "weaponId": "1468311",
+      "weaponName": "潮鸣之声",
+      "armorSlotIds": [
+        "1464111",
+        "1467411",
+        "1464311",
+        "1467711"
+      ],
+      "soulId": "10218",
+      "soulName": "点滴积累",
+      "expectedG0": 353143.395,
+      "dpsG0": 48375.8075,
+      "diff22vs4pcPct": 8.94,
+      "functionalRecommended": {
+        "primary": {
+          "setLabel": "隙间锐影(4)",
+          "setId": "14",
+          "weaponId": "1468311",
+          "weaponName": "潮鸣之声",
+          "armorSlotIds": [
+            "1464111",
+            "1464211",
+            "1464311",
+            "1464611"
+          ],
+          "soulId": "10147",
+          "soulName": "充能时间",
+          "expectedG0": 243043.71,
+          "dpsG0": 33293.6589,
+          "breakValue": 10791.726,
+          "vsPureDpsPct": -31.18,
+          "reason": "极限破韧+水木队重击拐（破韧10791.73较纯输出6955.73提升+55.15%）；非重击主C队平替10238破坏大王(期望268544.58/破韧10705.77/-23.96%)"
+        },
+        "alternatives": [
+          {
+            "setLabel": "隙间锐影(4)",
+            "soulId": "10238",
+            "soulName": "破坏大王",
+            "expectedG0": 268544.58,
+            "dpsG0": 36786.9288,
+            "breakValue": 10705.7742,
+            "vsPureDpsPct": -23.96
+          },
+          {
+            "setLabel": "摧锋(4)",
+            "soulId": "10238",
+            "soulName": "破坏大王",
+            "expectedG0": 248405.88,
+            "dpsG0": 34028.2027,
+            "breakValue": 8207.7602,
+            "vsPureDpsPct": -29.66
+          },
+          {
+            "setLabel": "行旅磨锋(4)",
+            "soulId": "10238",
+            "soulName": "破坏大王",
+            "expectedG0": 295363.42,
+            "dpsG0": 40460.7425,
+            "breakValue": 5991.1588,
+            "vsPureDpsPct": -16.36
+          }
+        ]
+      }
+    },
+    "108001": {
+      "heroId": "108001",
+      "heroName": "忒拉拉",
+      "profession": "猛攻",
+      "selectedType": "4pc",
+      "setLabel": "长空协奏(4)",
+      "weaponId": "1468111",
+      "weaponName": "旷野烈阳",
+      "armorSlotIds": [
+        "1460111",
+        "1460211",
+        "1460411",
+        "1460711"
+      ],
+      "soulId": "10122",
+      "soulName": "花之舞",
+      "expectedG0": 936948.04,
+      "dpsG0": 46383.57,
+      "diff22vs4pcPct": 2.69
+    },
+    "109001": {
+      "heroId": "109001",
+      "heroName": "末音",
+      "profession": "猛攻",
+      "selectedType": "2+2",
+      "setLabel": "星月齐音(2)+摧锋(2)",
+      "weaponId": "1468511",
+      "weaponName": "雷殛",
+      "armorSlotIds": [
+        "1463311",
+        "1461011",
+        "1461111",
+        "1463911"
+      ],
+      "soulId": "10122",
+      "soulName": "花之舞",
+      "expectedG0": 914997.57,
+      "dpsG0": 49193.42,
+      "diff22vs4pcPct": 6.83,
+      "ceilingDodgeAlt": {
+        "weaponId": "1468211",
+        "weaponName": "峰折川断",
+        "expectedG0": 921077.52,
+        "dpsG0": 49520.3,
+        "leadVsLeijiPct": 0.66
+      }
+    },
+    "109002": {
+      "heroId": "109002",
+      "heroName": "夏儿",
+      "profession": "爆发",
+      "selectedType": "4pc",
+      "setLabel": "藏锋破势(4)",
+      "weaponId": "1467911",
+      "weaponName": "破晓之光",
+      "armorSlotIds": [
+        "1461711",
+        "1461811",
+        "1461911",
+        "1462211"
+      ],
+      "soulId": "10237",
+      "soulName": "碧水激浪",
+      "expectedG0": 863153.46,
+      "dpsG0": 71929.455,
+      "diff22vs4pcPct": 4.64,
+      "notes": "2+2仅+4.64%<=5%故锁定藏锋破势(4)；严格按技能文本隔离10021修行中无地伤不触发光伤后，0精(863153.46)与满精(973811.32)均由10237碧水激浪登顶；进水/光队补足同色>=2印记时10071羽夜的思念(3963971)与碧水激浪(3964245)几乎持平。"
+    },
+    "111001": {
+      "heroId": "111001",
+      "heroName": "法兰塔",
+      "profession": "破坏",
+      "selectedType": "4pc",
+      "setLabel": "长空协奏(4)",
+      "weaponId": "1468611",
+      "weaponName": "云啸风吟",
+      "armorSlotIds": [
+        "1460111",
+        "1460211",
+        "1460511",
+        "1460811"
+      ],
+      "soulId": "10218",
+      "soulName": "点滴积累",
+      "expectedG0": 557775.965,
+      "dpsG0": 47269.1496,
+      "diff22vs4pcPct": 2.86,
+      "functionalRecommended": {
+        "primary": {
+          "setLabel": "摧锋(4)",
+          "setId": "13",
+          "weaponId": "1468611",
+          "weaponName": "云啸风吟",
+          "armorSlotIds": [
+            "1463311",
+            "1463411",
+            "1463511",
+            "1463811"
+          ],
+          "soulId": "10238",
+          "soulName": "破坏大王",
+          "expectedG0": 416589.64,
+          "dpsG0": 35304.2068,
+          "breakValue": 11145.0885,
+          "vsPureDpsPct": -25.31,
+          "reason": "实战团队增伤+破韧均衡主推：摧锋全队+15%伤叠加自身+48%暴伤拐与15%烙印易伤；若重常驻加攻可选10076碧空之下"
+        },
+        "alternatives": [
+          {
+            "setLabel": "隙间锐影(4)",
+            "armorSlotIds": [
+              "1464111",
+              "1464211",
+              "1464311",
+              "1464611"
+            ],
+            "soulId": "10238",
+            "soulName": "破坏大王",
+            "expectedG0": 212597.69,
+            "dpsG0": 18016.7534,
+            "breakValue": 14537.072,
+            "vsPureDpsPct": -61.88,
+            "note": "极限破韧首选（可平替10076碧空之下，避免10147充能时间浪费水木重击拐）"
+          },
+          {
+            "setLabel": "隙间锐影(4)",
+            "soulId": "10147",
+            "soulName": "充能时间",
+            "expectedG0": 188056.18,
+            "dpsG0": 15936.9644,
+            "breakValue": 14653.7835,
+            "vsPureDpsPct": -66.28
+          }
+        ]
+      }
+    },
+    "112001": {
+      "heroId": "112001",
+      "heroName": "姬瑟贝露",
+      "profession": "破坏",
+      "selectedType": "4pc",
+      "setLabel": "摧锋(4)",
+      "weaponId": "1468511",
+      "weaponName": "雷殛",
+      "armorSlotIds": [
+        "1463311",
+        "1463411",
+        "1463711",
+        "1463911"
+      ],
+      "soulId": "10218",
+      "soulName": "点滴积累",
+      "expectedG0": 437081.24,
+      "dpsG0": 45529.2958,
+      "diff22vs4pcPct": -4.8,
+      "functionalRecommended": {
+        "primary": {
+          "setLabel": "摧锋(4)",
+          "setId": "13",
+          "weaponId": "1468511",
+          "weaponName": "雷殛",
+          "armorSlotIds": [
+            "1463311",
+            "1463411",
+            "1463711",
+            "1463911"
+          ],
+          "soulId": "10238",
+          "soulName": "破坏大王",
+          "expectedG0": 402054.552,
+          "dpsG0": 41880.6825,
+          "breakValue": 8473.9697,
+          "vsPureDpsPct": -8.01,
+          "reason": "功能与输出合一完美解：摧锋4同时是纯输出最优；灵子主推10255彻底清理！(大招耗雷/暗印全队+12%/24%暴击率)或10238破坏大王(仅降8.01%)"
+        },
+        "alternatives": [
+          {
+            "setLabel": "摧锋(4)",
+            "soulId": "10255",
+            "soulName": "彻底清理！",
+            "note": "双爆队强烈推荐：重击耗雷/暗印自身破效率+9%/18%，星决耗雷/暗印全队暴击+12%/24%"
+          },
+          {
+            "setLabel": "隙间锐影(4)",
+            "armorSlotIds": [
+              "1464111",
+              "1464211",
+              "1464311",
+              "1464611"
+            ],
+            "soulId": "10147",
+            "soulName": "充能时间",
+            "expectedG0": 185767.566,
+            "dpsG0": 19350.7881,
+            "breakValue": 11141.7435,
+            "vsPureDpsPct": -57.5,
+            "note": "仅极限破韧数值参考，实战仍优先彻底清理！或破坏大王"
+          }
+        ]
+      }
+    },
+    "199003": {
+      "heroId": "199003",
+      "heroName": "诺诺",
+      "profession": "破坏",
+      "selectedType": "2+2",
+      "setLabel": "长空协奏(2)+行旅磨锋(2)",
+      "weaponId": "1468211",
+      "weaponName": "峰折川断",
+      "armorSlotIds": [
+        "1460111",
+        "1467411",
+        "1467611",
+        "1460811"
+      ],
+      "soulId": "10218",
+      "soulName": "点滴积累",
+      "expectedG0": 368888.02,
+      "dpsG0": 35132.1924,
+      "diff22vs4pcPct": 12.7,
+      "functionalRecommended": {
+        "primary": {
+          "setLabel": "隙间锐影(4)",
+          "setId": "14",
+          "weaponId": "1468211",
+          "weaponName": "峰折川断",
+          "armorSlotIds": [
+            "1464111",
+            "1464211",
+            "1464411",
+            "1464711"
+          ],
+          "soulId": "10238",
+          "soulName": "破坏大王",
+          "expectedG0": 222451.59,
+          "dpsG0": 21185.8657,
+          "breakValue": 17844.2462,
+          "vsPureDpsPct": -39.7,
+          "reason": "超高速破韧主推（破韧高达17844.25），配合天赋三蓄全队+15%攻与破坏大王破架势再+15%/30%攻"
+        },
+        "alternatives": [
+          {
+            "setLabel": "摧锋(4)",
+            "armorSlotIds": [
+              "1463311",
+              "1463411",
+              "1463711",
+              "1463911"
+            ],
+            "soulId": "10238",
+            "soulName": "破坏大王",
+            "expectedG0": 218976.6,
+            "dpsG0": 20854.9143,
+            "breakValue": 13680.5887,
+            "vsPureDpsPct": -40.64,
+            "note": "全队+15%伤害均衡次选"
+          },
+          {
+            "setLabel": "行旅磨锋(4)",
+            "soulId": "10238",
+            "soulName": "破坏大王",
+            "expectedG0": 266992.64,
+            "dpsG0": 25427.8705,
+            "breakValue": 9985.9861,
+            "vsPureDpsPct": -27.62
+          }
+        ]
+      }
+    }
+  },
+  "teams": {
+    "101008": {
+      "heroId": "101008",
+      "heroName": "佩佩",
+      "rotationUsed": "101008_main",
+      "soloRecommendedLoadout": {
+        "setLabel": "藏锋破势(2)+昂扬巡礼(2)",
+        "weaponId": "1468211",
+        "weaponName": "峰折川断",
+        "armorSlotIds": [
+          "1462511",
+          "1462611",
+          "1461911",
+          "1462211"
+        ],
+        "soulId": "10021",
+        "soulName": "修行中"
+      },
+      "inTeamLoadout": {
+        "swapped": false,
+        "setLabel": "藏锋破势(2)+昂扬巡礼(2)",
+        "weaponId": "1468211",
+        "weaponName": "峰折川断",
+        "armorSlotIds": [
+          "1462511",
+          "1462611",
+          "1461911",
+          "1462211"
+        ],
+        "soulId": "10021",
+        "soulName": "修行中",
+        "gainPct": 0
+      },
+      "activeLoadout": {
+        "setLabel": "藏锋破势(2)+昂扬巡礼(2)",
+        "weaponId": "1468211",
+        "weaponName": "峰折川断",
+        "armorSlotIds": [
+          "1462511",
+          "1462611",
+          "1461911",
+          "1462211"
+        ],
+        "soulId": "10021",
+        "soulName": "修行中"
+      },
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "grade": 0,
+          "weaponId": "1468911",
+          "weaponName": "无光低语",
+          "setId": "11",
+          "setName": "行旅磨锋",
+          "armorSlotIds": [
+            "1467311",
+            "1467411",
+            "1467511",
+            "1467711"
+          ],
+          "soulId": "10083",
+          "soulName": "一梦千约",
+          "supportStatsSummary": {
+            "atkTotal": 1643,
+            "defTotal": 412,
+            "defBlack": 412,
+            "hpBlack": 8787,
+            "ovlBlack": 905
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 91.46,
+              "marksClosed": true,
+              "reason": "行旅磨锋(4)+潮汐圣典+热火朝天，70/30分3092191；提供32%易伤、30%受破与趁胜追击，高压破韧场景实战极佳"
+            },
+            {
+              "rank": 2,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 87.97,
+              "marksClosed": true,
+              "reason": "摧锋(4)+云啸风吟+热火朝天（此时璐璐卡改穿行旅磨锋4），70/30分2974413，破架势期望5309674居全榜最高"
+            },
+            {
+              "rank": 3,
+              "heroId": "112001",
+              "heroName": "姬瑟贝露",
+              "retainPct": 84.06,
+              "marksClosed": true,
+              "reason": "摧锋(4)+迅霆断岳+热火朝天（璐璐卡改穿行旅磨锋4），70/30分2842195；提供全队破效率+30%与破架势+32%全队攻"
+            },
+            {
+              "rank": 4,
+              "heroId": "199003",
+              "heroName": "诺诺",
+              "retainPct": 83.58,
+              "marksClosed": true,
+              "reason": "4★平民替换：摧锋(4)+峰折川断+今日风平浪静，70/30分2825999；全队+15%攻且共鸣地属性"
+            },
+            {
+              "rank": 5,
+              "heroId": "199001",
+              "heroName": "星临者（女）",
+              "retainPct": 82.16,
+              "marksClosed": true,
+              "reason": "4★免费满弦胚子：行旅磨锋(4)+无瑕重刃+热火朝天，70/30分2777946（男版199002同分同保留率）"
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "heroId": "108002",
+          "heroName": "璐璐卡",
+          "grade": 0,
+          "weaponId": "1469211",
+          "weaponName": "潮汐圣典",
+          "setId": "13",
+          "setName": "摧锋",
+          "armorSlotIds": [
+            "1463311",
+            "1463411",
+            "1463511",
+            "1463811"
+          ],
+          "soulId": "10032",
+          "soulName": "唤灵",
+          "supportStatsSummary": {
+            "atkTotal": 1768,
+            "defTotal": 396,
+            "defBlack": 396,
+            "hpBlack": 11515,
+            "ovlBlack": 238
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 76.91,
+              "marksClosed": true,
+              "reason": "摧锋(4)+潮汐圣典+热火朝天，70/30分2600550；失去璐璐卡双爆拐与治疗后降幅明显，仅无璐璐卡时顶替"
+            },
+            {
+              "rank": 2,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 74.13,
+              "marksClosed": true,
+              "reason": "摧锋(4)+云啸风吟+热火朝天，70/30分2506326；补48%暴伤与破架势易伤，无治疗续航"
+            },
+            {
+              "rank": 3,
+              "heroId": "112001",
+              "heroName": "姬瑟贝露",
+              "retainPct": 72.14,
+              "marksClosed": true,
+              "reason": "摧锋(4)+迅霆断岳+彻底清理！，70/30分2439200；借彻底清理！补全队12%暴击率"
+            },
+            {
+              "rank": 4,
+              "heroId": "199003",
+              "heroName": "诺诺",
+              "retainPct": 71.82,
+              "marksClosed": true,
+              "reason": "4★：摧锋(4)+峰折川断+热火朝天，70/30分2428314"
+            }
+          ]
+        }
+      ],
+      "markClosure": {
+        "fullyClosed": true,
+        "genPool": {
+          "冰": 3,
+          "暗": 2,
+          "水": 1
+        },
+        "markDetails": {
+          "佩佩自产": "101008_main自产3地印记，自足触发重击/大招地伤+20%/+30%门槛"
+        }
+      },
+      "metrics": {
+        "expNormal": 2600850,
+        "expBroken": 5201696.3,
+        "dpsNormal": 260085,
+        "dpsBroken": 520169.63,
+        "score7030": 3381103.89
+      },
+      "star4MaxGradeNotes": "全4★6弦组合无一反超0弦兰香子+璐璐卡。最优4★满弦为璐璐卡(0弦)+艾妮丝(4★6弦)，70/30分由2758990提升至3178294(+15.20%，距最佳仅-6.00%，小幅反超0弦阿比+璐璐卡3092191)；其次璐璐卡+星临者女/男(6弦)3169424(+14.09%，-6.26%)、璐璐卡+诺诺(6弦)3119355(+10.38%，-7.74%)。",
+      "specialMechanicsNotes": "佩佩星鸣技与强化重击切人不打断，双爆乘区极缺；璐璐卡(21%减防+41%暴击率+30%暴伤+15%摧锋+13%唤灵攻)与兰香子(32%星决全伤+木棺全属伤+25%行旅+22%一梦千约攻)乘区完美互补，常态期望较单人提升+244.16%。"
+    },
+    "101010": {
+      "heroId": "101010",
+      "heroName": "涂山小玉",
+      "rotationUsed": "101010_main",
+      "soloRecommendedLoadout": {
+        "setLabel": "长空协奏(4)",
+        "weaponId": "1468611",
+        "weaponName": "云啸风吟",
+        "armorSlotIds": [
+          "1460111",
+          "1460211",
+          "1460511",
+          "1460811"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "inTeamLoadout": {
+        "swapped": true,
+        "setLabel": "长空协奏(2)+行旅磨锋(2)",
+        "weaponId": "1468611",
+        "weaponName": "云啸风吟",
+        "armorSlotIds": [
+          "1467311",
+          "1467411",
+          "1460511",
+          "1460811"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞",
+        "gainPct": 5.14
+      },
+      "activeLoadout": {
+        "setLabel": "长空协奏(2)+行旅磨锋(2)",
+        "weaponId": "1468611",
+        "weaponName": "云啸风吟",
+        "armorSlotIds": [
+          "1467311",
+          "1467411",
+          "1460511",
+          "1460811"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "grade": 0,
+          "weaponId": "1468911",
+          "weaponName": "无光低语",
+          "setId": "13",
+          "setName": "摧锋",
+          "armorSlotIds": [
+            "1463311",
+            "1463411",
+            "1463511",
+            "1463811"
+          ],
+          "soulId": "10083",
+          "soulName": "一梦千约",
+          "supportStatsSummary": {
+            "atkTotal": 1643,
+            "defTotal": 412,
+            "defBlack": 412,
+            "hpBlack": 8787,
+            "ovlBlack": 905
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "199008",
+              "heroName": "枫糖",
+              "retainPct": 92.6,
+              "marksClosed": false,
+              "reason": "提供3枚光印记与光/木增伤+真伤（光印记由0/4缩至3/4近闭环），穿行旅磨锋+热火朝天+辉光裂痕，70/30评分3,534,620。"
+            },
+            {
+              "rank": 2,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 90.06,
+              "marksClosed": false,
+              "reason": "穿摧锋+热火朝天，提供30%架势破坏效率、回8能量及破架势趁胜追击20%易伤，破架势期望达4,208,259。"
+            },
+            {
+              "rank": 3,
+              "heroId": "108002",
+              "heroName": "璐璐卡",
+              "retainPct": 89.6,
+              "marksClosed": false,
+              "reason": "穿行旅磨锋+唤灵，提供最高20%全队暴击率与21%减防，与米砂形成双减防双治疗高容错。"
+            },
+            {
+              "rank": 4,
+              "heroId": "112002",
+              "heroName": "艾妮丝",
+              "retainPct": 84.76,
+              "marksClosed": false,
+              "reason": "提供1枚光印记及主控16%攻击+15%重击增伤，光印记缺口缩至3。"
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "grade": 0,
+          "weaponId": "1469011",
+          "weaponName": "古木之谕",
+          "setId": "15",
+          "setName": "愈伤的慈悲",
+          "armorSlotIds": [
+            "1465911",
+            "1466011",
+            "1466111",
+            "1466411"
+          ],
+          "soulId": "10146",
+          "soulName": "新生",
+          "supportStatsSummary": {
+            "atkTotal": 1754,
+            "defTotal": 404,
+            "defBlack": 404,
+            "hpBlack": 11549,
+            "ovlBlack": 230
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "199001",
+              "heroName": "星临者（女）",
+              "retainPct": 86.54,
+              "marksClosed": false,
+              "reason": "动态复制小玉自产风印记(+2风)保住风系闭环，穿摧锋+热火朝天提供10%穿透与10%全属伤，男版199002数据完全一致。"
+            },
+            {
+              "rank": 2,
+              "heroId": "199008",
+              "heroName": "枫糖",
+              "retainPct": 81.82,
+              "marksClosed": false,
+              "reason": "提供3枚光印记大幅缓解光印记缺口（总缺口3），穿摧锋+热火朝天补光增伤与真伤。"
+            },
+            {
+              "rank": 3,
+              "heroId": "102001",
+              "heroName": "莉莉",
+              "retainPct": 79.74,
+              "marksClosed": false,
+              "reason": "产3枚风印记稳定闭合风系消耗，并提供全队20%风伤与自动格挡反击。"
+            },
+            {
+              "rank": 4,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 79.47,
+              "marksClosed": false,
+              "reason": "产2风印记保风系闭环，提供48%主控暴伤与破架势15%易伤，破架势表现4,047,231。"
+            }
+          ]
+        }
+      ],
+      "markClosure": {
+        "fullyClosed": false,
+        "genPool": {
+          "冰": 2,
+          "暗": 2,
+          "风": 2,
+          "木": 1
+        },
+        "markDetails": {
+          "风": {
+            "needed": 2,
+            "supplied": 2,
+            "closed": true
+          },
+          "光": {
+            "needed": 4,
+            "supplied": 0,
+            "closed": false
+          }
+        }
+      },
+      "metrics": {
+        "expNormal": 3506647.97,
+        "expBroken": 4541680.72,
+        "dpsNormal": 216459.75,
+        "dpsBroken": 280350.66,
+        "score7030": 3817157.79
+      },
+      "star4MaxGradeNotes": "无4★满弦组合反超0弦最佳兰香子+米砂（3,817,158）。最接近为星临者（女/男）(4★6弦)+枫糖(4★6弦) 3,785,990（-0.82%，较0弦提升+23.09%）及米砂(5★0弦)+枫糖(4★6弦) 3,755,845（-1.61%）。",
+      "specialMechanicsNotes": "涂山小玉进队后长空协奏(2)+行旅磨锋(2)较单人最优长空协奏(4)（3,630,443）反超+5.14% > 5%，故按口径A换装；另第2名近闭环对比队为米砂+枫糖（70/30=3,519,716），风2/2闭环且光3/4仅差1枚（4弦大招自产1光或光奇波即完全闭环）。"
+    },
+    "103002": {
+      "heroId": "103002",
+      "heroName": "红宝石",
+      "rotationUsed": "103002_entry_thunder_3mag",
+      "soloRecommendedLoadout": {
+        "setLabel": "藏锋破势(4)",
+        "weaponId": "1468111",
+        "weaponName": "旷野烈阳",
+        "armorSlotIds": [
+          "1461711",
+          "1461811",
+          "1462111",
+          "1462411"
+        ],
+        "soulId": "10154",
+        "soulName": "月下秘仪"
+      },
+      "inTeamLoadout": {
+        "swapped": false,
+        "setLabel": "藏锋破势(4)",
+        "weaponId": "1468111",
+        "weaponName": "旷野烈阳",
+        "armorSlotIds": [
+          "1461711",
+          "1461811",
+          "1462111",
+          "1462411"
+        ],
+        "soulId": "10154",
+        "soulName": "月下秘仪",
+        "gainPct": 0
+      },
+      "activeLoadout": {
+        "setLabel": "藏锋破势(4)",
+        "weaponId": "1468111",
+        "weaponName": "旷野烈阳",
+        "armorSlotIds": [
+          "1461711",
+          "1461811",
+          "1462111",
+          "1462411"
+        ],
+        "soulId": "10154",
+        "soulName": "月下秘仪"
+      },
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "108002",
+          "heroName": "璐璐卡",
+          "grade": 0,
+          "weaponId": "1469211",
+          "weaponName": "潮汐圣典",
+          "setId": "11",
+          "setName": "行旅磨锋",
+          "armorSlotIds": [
+            "1467311",
+            "1467411",
+            "1467511",
+            "1467711"
+          ],
+          "soulId": "10032",
+          "soulName": "唤灵",
+          "supportStatsSummary": {
+            "atkTotal": 1768,
+            "defTotal": 396,
+            "defBlack": 396,
+            "hpBlack": 11515,
+            "ovlBlack": 238
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "101014",
+              "heroName": "兰香子",
+              "retainPct": 82.73,
+              "marksClosed": false,
+              "reason": "保留姬瑟贝露1雷解锁3弹匣，提供32%全伤+全属伤，但缺失璐璐卡高额暴击率与21%减防。"
+            },
+            {
+              "rank": 2,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 77.46,
+              "marksClosed": false,
+              "reason": "双破坏位破架势极快（破架势7,101,312），但常态乘区不足。"
+            },
+            {
+              "rank": 3,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 74.52,
+              "marksClosed": false,
+              "reason": "提供48%主控暴伤与15%破韧易伤，破架势7,360,228，常态偏低。"
+            },
+            {
+              "rank": 4,
+              "heroId": "199001",
+              "heroName": "星临者（女）",
+              "retainPct": 70.7,
+              "marksClosed": true,
+              "reason": "复制姬瑟贝露的雷印记达成2雷完全闭环，并附10%穿透与10%全属伤（男版199002一致）。"
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "heroId": "112001",
+          "heroName": "姬瑟贝露",
+          "grade": 0,
+          "weaponId": "1468411",
+          "weaponName": "迅霆断岳",
+          "setId": "13",
+          "setName": "摧锋",
+          "armorSlotIds": [
+            "1463311",
+            "1463411",
+            "1463511",
+            "1463811"
+          ],
+          "soulId": "10196",
+          "soulName": "热火朝天",
+          "supportStatsSummary": {
+            "atkTotal": 1916,
+            "defTotal": 377,
+            "defBlack": 377,
+            "hpBlack": 8378,
+            "ovlBlack": 202
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "101014",
+              "heroName": "兰香子",
+              "retainPct": 96.37,
+              "marksClosed": false,
+              "reason": "走2弹匣标准轴（103002_main），凭借兰香子高额全伤/全属伤斩获纯常态DPS第1（185,051），70/30=4,707,341。"
+            },
+            {
+              "rank": 2,
+              "heroId": "108003",
+              "heroName": "米蒂",
+              "retainPct": 90.81,
+              "marksClosed": true,
+              "reason": "单人供3雷实现100%印记闭环+3弹匣轴，常态DPS达176,583（高于#1常态），附带10s全队+10星决回能最舒适。"
+            },
+            {
+              "rank": 3,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 88.29,
+              "marksClosed": false,
+              "reason": "走2弹匣轴，提供30%架势破坏效率+额外回8能量+破架势易伤。"
+            },
+            {
+              "rank": 4,
+              "heroId": "109001",
+              "heroName": "末音",
+              "retainPct": 84.28,
+              "marksClosed": true,
+              "reason": "客串副C产4雷解锁3弹匣且完全闭环，常态DPS 163,707。"
+            }
+          ]
+        }
+      ],
+      "markClosure": {
+        "fullyClosed": false,
+        "genPool": {
+          "水": 1,
+          "冰": 1,
+          "雷": 1,
+          "暗": 1
+        },
+        "markDetails": {
+          "雷": {
+            "needed": 2,
+            "supplied": 1,
+            "closed": false
+          }
+        }
+      },
+      "metrics": {
+        "expNormal": 3234365.02,
+        "expBroken": 8735187.83,
+        "dpsNormal": 165864.87,
+        "dpsBroken": 447958.35,
+        "score7030": 4884611.87
+      },
+      "star4MaxGradeNotes": "无4★满弦组合反超0弦最佳璐璐卡+姬瑟贝露（4,884,612）。最高为璐璐卡(0弦)+诺诺(4★6弦) 4,527,581（-7.31%）与璐璐卡(0弦)+米蒂(4★6弦) 4,460,220（-8.69%）。",
+      "specialMechanicsNotes": "公测实测机制：红宝石星携技消耗1枚雷印记时，实际可触发天赋「以心燃焰」获得12发弹药（技能文本未明写），解锁103002_entry_thunder_3mag（单人DPS从55,649跃升至67,649，+21.56%）。#1璐璐卡+姬瑟贝露虽总供1雷（R缺1雷超限），但R只消耗1火印记所提供的5s无限弹药已够覆盖4.4s第3波12连段；对比#2兰香子+璐璐卡（2弹匣纯常态DPS第一185,051）、#3璐璐卡+米蒂（100%印记闭环+3雷+回能舒适）。"
+    },
+    "107001": {
+      "heroId": "107001",
+      "heroName": "西芙莉雅",
+      "rotationUsed": "107001_main",
+      "soloRecommendedLoadout": {
+        "setLabel": "长空协奏(4)",
+        "weaponId": "1468611",
+        "weaponName": "云啸风吟",
+        "armorSlotIds": [
+          "1460111",
+          "1460211",
+          "1460511",
+          "1460811"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "inTeamLoadout": {
+        "swapped": true,
+        "setLabel": "长空协奏(2)+星月齐音(2)",
+        "weaponId": "1468611",
+        "weaponName": "云啸风吟",
+        "armorSlotIds": [
+          "1460911",
+          "1461011",
+          "1460411",
+          "1460811"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞",
+        "gainPct": 5.56
+      },
+      "activeLoadout": {
+        "setLabel": "长空协奏(2)+星月齐音(2)",
+        "weaponId": "1468611",
+        "weaponName": "云啸风吟",
+        "armorSlotIds": [
+          "1460911",
+          "1461011",
+          "1460411",
+          "1460811"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "grade": 0,
+          "weaponId": "1468911",
+          "weaponName": "无光低语",
+          "setId": "12",
+          "setName": "陷阵勇志",
+          "armorSlotIds": [
+            "1464911",
+            "1465011",
+            "1460311",
+            "1460611"
+          ],
+          "soulId": "10083",
+          "soulName": "一梦千约",
+          "supportStatsSummary": {
+            "atkTotal": 1643,
+            "defTotal": 412,
+            "defBlack": 412,
+            "hpBlack": 8787,
+            "ovlBlack": 905
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "199001",
+              "heroName": "星临者（女）",
+              "retainPct": 93.85,
+              "marksClosed": true,
+              "reason": "动态复制米砂所产木印记(+2木)使木风100%闭环，提供10%穿透+10%全属伤；6弦后反超0弦最佳+7.06%（男版199002一致）。"
+            },
+            {
+              "rank": 2,
+              "heroId": "101003",
+              "heroName": "寒悠悠",
+              "retainPct": 89.63,
+              "marksClosed": false,
+              "reason": "提供0弦最高+40%全队超限强度，虽缺1木但对高超限占比西芙莉雅增益显著。"
+            },
+            {
+              "rank": 3,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 87.79,
+              "marksClosed": false,
+              "reason": "提供30%破架势效率+回8星决蓄能，破架势1,938,070。"
+            },
+            {
+              "rank": 4,
+              "heroId": "108002",
+              "heroName": "璐璐卡",
+              "retainPct": 84.49,
+              "marksClosed": false,
+              "reason": "提供20%暴击率与21%减防，保障生存与双奶容错。"
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "grade": 0,
+          "weaponId": "1469011",
+          "weaponName": "古木之谕",
+          "setId": "15",
+          "setName": "愈伤的慈悲",
+          "armorSlotIds": [
+            "1465911",
+            "1466011",
+            "1466111",
+            "1466411"
+          ],
+          "soulId": "10146",
+          "soulName": "新生",
+          "supportStatsSummary": {
+            "atkTotal": 1754,
+            "defTotal": 404,
+            "defBlack": 404,
+            "hpBlack": 11549,
+            "ovlBlack": 230
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "199001",
+              "heroName": "星临者（女）",
+              "retainPct": 95.33,
+              "marksClosed": false,
+              "reason": "复制2木保木系闭环但缺2风；4★6弦下与兰香子组队反超0弦最佳+10.67%（男版199002一致）。"
+            },
+            {
+              "rank": 2,
+              "heroId": "101003",
+              "heroName": "寒悠悠",
+              "retainPct": 79.85,
+              "marksClosed": false,
+              "reason": "提供+40%全队超限强度，但缺少风/木印记供给（总缺口4）。"
+            },
+            {
+              "rank": 3,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 76.21,
+              "marksClosed": false,
+              "reason": "提供破架势效率+30%与回能，但缺风木印记。"
+            },
+            {
+              "rank": 4,
+              "heroId": "108002",
+              "heroName": "璐璐卡",
+              "retainPct": 73.48,
+              "marksClosed": false,
+              "reason": "提供治疗、暴击与21%减防，缺风木印记。"
+            }
+          ]
+        }
+      ],
+      "markClosure": {
+        "fullyClosed": false,
+        "genPool": {
+          "冰": 2,
+          "暗": 2,
+          "风": 2,
+          "木": 1
+        },
+        "markDetails": {
+          "木": {
+            "needed": 2,
+            "supplied": 1,
+            "closed": false
+          },
+          "风": {
+            "needed": 2,
+            "supplied": 2,
+            "closed": true
+          }
+        }
+      },
+      "metrics": {
+        "expNormal": 1888262.38,
+        "expBroken": 2133864.33,
+        "dpsNormal": 134875.88,
+        "dpsBroken": 152418.88,
+        "score7030": 1961942.96
+      },
+      "star4MaxGradeNotes": "存在显著4★满弦反超：兰香子(5★0弦)+星临者(4★6弦) 达 2,189,460（+10.67%）；米砂(5★0弦)+星临者(4★6弦) 达 2,118,093（+7.06%，且风/木印记100%完全闭环）。主因主角4弦20%全属伤+15%穿透与6弦15%全属伤，且必满弦。",
+      "specialMechanicsNotes": "西芙莉雅进队后长空协奏(2)+星月齐音(2)较单人最优长空协奏(4)（1,874,208）反超+5.56% > 5%，故按口径A换装；另完全闭环对比队为米砂+星临者（0弦70/30=1,743,031，风2/2、木3/2完全闭环，主角满弦即反超#1）。"
+    },
+    "108001": {
+      "heroId": "108001",
+      "heroName": "忒拉拉",
+      "rotationUsed": "108001_main",
+      "soloRecommendedLoadout": {
+        "setLabel": "长空协奏(4)",
+        "weaponId": "1468111",
+        "weaponName": "旷野烈阳",
+        "armorSlotIds": [
+          "1460111",
+          "1460211",
+          "1460411",
+          "1460711"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "inTeamLoadout": {
+        "swapped": false,
+        "setLabel": "长空协奏(4)",
+        "weaponId": "1468111",
+        "weaponName": "旷野烈阳",
+        "armorSlotIds": [
+          "1460111",
+          "1460211",
+          "1460411",
+          "1460711"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞",
+        "gainPct": 0
+      },
+      "activeLoadout": {
+        "setLabel": "长空协奏(4)",
+        "weaponId": "1468111",
+        "weaponName": "旷野烈阳",
+        "armorSlotIds": [
+          "1460111",
+          "1460211",
+          "1460411",
+          "1460711"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101003",
+          "heroName": "寒悠悠",
+          "grade": 0,
+          "weaponId": "1468711",
+          "weaponName": "不熄的炎光",
+          "setId": "11",
+          "setName": "行旅磨锋",
+          "armorSlotIds": [
+            "1467311",
+            "1467411",
+            "1467511",
+            "1467711"
+          ],
+          "soulId": "10241",
+          "soulName": "夜栖鸮语",
+          "supportStatsSummary": {
+            "atkTotal": 1676,
+            "defTotal": 378,
+            "defBlack": 378,
+            "hpBlack": 7887,
+            "ovlBlack": 682
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "199001",
+              "heroName": "星临者（女）",
+              "retainPct": 91.16,
+              "marksClosed": true,
+              "reason": "复制忒拉拉自产火印记(+2火)实现火风双闭环，提供10%穿透与10%全属伤（男版199002一致）。"
+            },
+            {
+              "rank": 2,
+              "heroId": "101014",
+              "heroName": "兰香子",
+              "retainPct": 82.64,
+              "marksClosed": false,
+              "reason": "提供32%全伤+全属伤+超限转化，但缺2火印记导致忒拉拉失去多段火超限。"
+            },
+            {
+              "rank": 3,
+              "heroId": "103002",
+              "heroName": "红宝石",
+              "retainPct": 77.15,
+              "marksClosed": true,
+              "reason": "双火接力产火实现印记闭环，但辅助乘区匮乏。"
+            },
+            {
+              "rank": 4,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 74.28,
+              "marksClosed": false,
+              "reason": "提供30%破架势效率+回能，缺2火印记。"
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "grade": 0,
+          "weaponId": "1469011",
+          "weaponName": "古木之谕",
+          "setId": "12",
+          "setName": "陷阵勇志",
+          "armorSlotIds": [
+            "1464911",
+            "1465011",
+            "1460311",
+            "1460611"
+          ],
+          "soulId": "10146",
+          "soulName": "新生",
+          "supportStatsSummary": {
+            "atkTotal": 1754,
+            "defTotal": 404,
+            "defBlack": 404,
+            "hpBlack": 11549,
+            "ovlBlack": 230
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "101014",
+              "heroName": "兰香子",
+              "retainPct": 88.93,
+              "marksClosed": false,
+              "reason": "泛用高额全伤/全属伤拐，但缺2风印记无法闭合大招风超限。"
+            },
+            {
+              "rank": 2,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 84.73,
+              "marksClosed": true,
+              "reason": "产2风实现双系闭环，提供48%暴伤与15%破架势易伤，破架势期望2,440,588。"
+            },
+            {
+              "rank": 3,
+              "heroId": "102001",
+              "heroName": "莉莉",
+              "retainPct": 82.52,
+              "marksClosed": true,
+              "reason": "产3风闭环+全队20%风伤（4★6弦与寒悠悠6弦组队反超0弦最佳+5.41%）。"
+            },
+            {
+              "rank": 4,
+              "heroId": "101010",
+              "heroName": "涂山小玉",
+              "retainPct": 79.33,
+              "marksClosed": true,
+              "reason": "产3风印记保闭环，副C补伤。"
+            }
+          ]
+        }
+      ],
+      "markClosure": {
+        "fullyClosed": true,
+        "genPool": {
+          "火": 5,
+          "风": 2,
+          "木": 1
+        },
+        "markDetails": {
+          "火": {
+            "needed": 2,
+            "supplied": 5,
+            "closed": true
+          },
+          "风": {
+            "needed": 2,
+            "supplied": 2,
+            "closed": true
+          }
+        }
+      },
+      "metrics": {
+        "expNormal": 2199493.08,
+        "expBroken": 2493111.58,
+        "dpsNormal": 108885.8,
+        "dpsBroken": 123421.37,
+        "score7030": 2287578.63
+      },
+      "star4MaxGradeNotes": "存在显著4★满弦反超：寒悠悠(4★6弦)+米砂(5★0弦) 达 2,615,597（+9.73% vs 2+2审计基分2,383,765，+14.34% vs 0弦4pc本队）；寒悠悠(4★6弦)+莉莉(4★6弦) 达 2,512,679（+5.41%）；米砂(0弦)+星临者(4★6弦) 达 2,494,733（+4.66%）；莉莉(4★6弦)+星临者(4★6弦) 达 2,406,132（+0.94%）。",
+      "specialMechanicsNotes": "忒拉拉进队复核长空协奏(2)+星月齐音(2)配云啸风吟仅2,383,765，较长空协奏(4)+旷野烈阳（2,287,579）仅领先+4.20% <= 5%，按口径A不换装仍守长空协奏(4)。注：team_candidates.json 中 substitutes 的 retainPct 沿用2+2审计基分 2,383,765 作分母。"
+    },
+    "109001": {
+      "heroId": "109001",
+      "heroName": "末音",
+      "rotationUsed": "109001_main",
+      "soloRecommendedLoadout": {
+        "setLabel": "星月齐音(2)+摧锋(2)",
+        "weaponId": "1468511",
+        "weaponName": "雷殛",
+        "armorSlotIds": [
+          "1463311",
+          "1461011",
+          "1461111",
+          "1463911"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "inTeamLoadout": {
+        "swapped": false,
+        "setLabel": "星月齐音(2)+摧锋(2)",
+        "weaponId": "1468511",
+        "weaponName": "雷殛",
+        "armorSlotIds": [
+          "1463311",
+          "1461011",
+          "1461111",
+          "1463911"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞",
+        "gainPct": 0
+      },
+      "activeLoadout": {
+        "setLabel": "星月齐音(2)+摧锋(2)",
+        "weaponId": "1468511",
+        "weaponName": "雷殛",
+        "armorSlotIds": [
+          "1463311",
+          "1461011",
+          "1461111",
+          "1463911"
+        ],
+        "soulId": "10122",
+        "soulName": "花之舞"
+      },
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "grade": 0,
+          "weaponId": "1468911",
+          "weaponName": "无光低语",
+          "setId": "11",
+          "setName": "行旅磨锋",
+          "armorSlotIds": [
+            "1467311",
+            "1467411",
+            "1467511",
+            "1467711"
+          ],
+          "soulId": "10083",
+          "soulName": "一梦千约",
+          "supportStatsSummary": {
+            "atkTotal": 1643,
+            "defTotal": 412,
+            "defBlack": 412,
+            "hpBlack": 8787,
+            "ovlBlack": 905
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "108003",
+              "heroName": "米蒂",
+              "retainPct": 93.35,
+              "marksClosed": true,
+              "reason": "产3雷+18%雷易伤+全队回10星决蓄能，与米砂双闭环（4★6弦后直接反超0弦最佳+5.20%）。"
+            },
+            {
+              "rank": 2,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 89.93,
+              "marksClosed": true,
+              "reason": "穿摧锋+热火朝天保风系闭环，提供30%破架势效率+回8星决蓄能+20%破架势易伤。"
+            },
+            {
+              "rank": 3,
+              "heroId": "108002",
+              "heroName": "璐璐卡",
+              "retainPct": 87.88,
+              "marksClosed": true,
+              "reason": "穿行旅磨锋+唤灵保双闭环，提供最高20%暴击率与21%减防。"
+            },
+            {
+              "rank": 4,
+              "heroId": "112001",
+              "heroName": "姬瑟贝露",
+              "retainPct": 85.16,
+              "marksClosed": true,
+              "reason": "穿摧锋+热火朝天，破架势阶段输出达2,902,334。"
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "heroId": "107002",
+          "heroName": "米砂",
+          "grade": 0,
+          "weaponId": "1469011",
+          "weaponName": "古木之谕",
+          "setId": "13",
+          "setName": "摧锋",
+          "armorSlotIds": [
+            "1463311",
+            "1463411",
+            "1463511",
+            "1463811"
+          ],
+          "soulId": "10146",
+          "soulName": "新生",
+          "supportStatsSummary": {
+            "atkTotal": 1754,
+            "defTotal": 404,
+            "defBlack": 404,
+            "hpBlack": 11549,
+            "ovlBlack": 230
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "108003",
+              "heroName": "米蒂",
+              "retainPct": 98.28,
+              "marksClosed": false,
+              "reason": "0弦保留率高达98.28%，且4★6弦下与兰香子组队可直接反超0弦最佳+10.48%（仅缺2风需奇波补或舍R风超限）。"
+            },
+            {
+              "rank": 2,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 91.51,
+              "marksClosed": true,
+              "reason": "产2风印记实现风系闭环，提供48%暴伤与15%破架势易伤，破架势期望3,120,961。"
+            },
+            {
+              "rank": 3,
+              "heroId": "108002",
+              "heroName": "璐璐卡",
+              "retainPct": 90.15,
+              "marksClosed": false,
+              "reason": "穿摧锋+唤灵提供20%暴击与21%减防，缺2风印记。"
+            },
+            {
+              "rank": 4,
+              "heroId": "102001",
+              "heroName": "莉莉",
+              "retainPct": 85.48,
+              "marksClosed": true,
+              "reason": "产3风印记保闭环，提供全队20%风伤与自动格挡。"
+            }
+          ]
+        }
+      ],
+      "markClosure": {
+        "fullyClosed": true,
+        "genPool": {
+          "冰": 2,
+          "暗": 2,
+          "风": 2,
+          "木": 1
+        },
+        "markDetails": {
+          "风": {
+            "needed": 2,
+            "supplied": 2,
+            "closed": true
+          }
+        }
+      },
+      "metrics": {
+        "expNormal": 2114608.5,
+        "expBroken": 2820396.65,
+        "dpsNormal": 113688.63,
+        "dpsBroken": 151634.23,
+        "score7030": 2326344.94
+      },
+      "star4MaxGradeNotes": "存在显著4★满弦反超：兰香子(5★0弦)+米蒂(4★6弦) 达 2,677,443（反超0弦最佳 +10.48%，2弦+15%雷易伤+4弦+15%全队超限强度）；米砂(5★0弦)+米蒂(4★6弦) 达 2,549,519（反超 +5.20%且100%闭环）。",
+      "specialMechanicsNotes": "末音常规实战主推无完美闪避榜第1的雷武「雷殛」(1468511)；「峰折川断」(1468211)仅在满3层完美闪避下微弱领先+0.66%。注：team_candidates.json 计算 metrics 沿用峰折川断理论上限（2,423,456.37）。套装星月齐音(2)+摧锋(2)较摧锋(4)领先+6.83% > 5%（雷殛下亦+6.13% > 5%），按口径A采用2+2。"
+    },
+    "109002": {
+      "heroId": "109002",
+      "heroName": "夏儿",
+      "rotationUsed": "109002_main",
+      "soloRecommendedLoadout": {
+        "setLabel": "藏锋破势(4)",
+        "weaponId": "1467911",
+        "weaponName": "破晓之光",
+        "armorSlotIds": [
+          "1461711",
+          "1461811",
+          "1461911",
+          "1462211"
+        ],
+        "soulId": "10237",
+        "soulName": "碧水激浪"
+      },
+      "inTeamLoadout": {
+        "swapped": false,
+        "setLabel": "藏锋破势(4)",
+        "weaponId": "1467911",
+        "weaponName": "破晓之光",
+        "armorSlotIds": [
+          "1461711",
+          "1461811",
+          "1461911",
+          "1462211"
+        ],
+        "soulId": "10237",
+        "soulName": "碧水激浪",
+        "gainPct": 0
+      },
+      "activeLoadout": {
+        "setLabel": "藏锋破势(4)",
+        "weaponId": "1467911",
+        "weaponName": "破晓之光",
+        "armorSlotIds": [
+          "1461711",
+          "1461811",
+          "1461911",
+          "1462211"
+        ],
+        "soulId": "10237",
+        "soulName": "碧水激浪"
+      },
+      "teammates": [
+        {
+          "slot": 1,
+          "heroId": "101014",
+          "heroName": "兰香子",
+          "grade": 0,
+          "weaponId": "1468911",
+          "weaponName": "无光低语",
+          "setId": "11",
+          "setName": "行旅磨锋",
+          "armorSlotIds": [
+            "1467311",
+            "1467411",
+            "1467511",
+            "1467711"
+          ],
+          "soulId": "10083",
+          "soulName": "一梦千约",
+          "supportStatsSummary": {
+            "atkTotal": 1643,
+            "defTotal": 412,
+            "defBlack": 412,
+            "hpBlack": 8787,
+            "ovlBlack": 905
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 92.04,
+              "marksClosed": true,
+              "reason": "行旅磨锋(4)+潮汐圣典+热火朝天，70/30分3648791；水印记池达3枚极充裕，兼顾32%易伤与破韧"
+            },
+            {
+              "rank": 2,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 87.95,
+              "marksClosed": true,
+              "reason": "摧锋(4)+云啸风吟+热火朝天（璐璐卡改穿行旅磨锋4），70/30分3486619；破架势期望6207806居全榜最高"
+            },
+            {
+              "rank": 3,
+              "heroId": "199003",
+              "heroName": "诺诺",
+              "retainPct": 86.31,
+              "marksClosed": true,
+              "reason": "4★：摧锋(4)+峰折川断+热火朝天，70/30分3421375；璐璐卡保水印闭环"
+            },
+            {
+              "rank": 4,
+              "heroId": "112001",
+              "heroName": "姬瑟贝露",
+              "retainPct": 84.95,
+              "marksClosed": true,
+              "reason": "摧锋(4)+迅霆断岳+热火朝天，70/30分3367745"
+            },
+            {
+              "rank": 5,
+              "heroId": "107002",
+              "heroName": "米砂",
+              "retainPct": 84.04,
+              "marksClosed": true,
+              "reason": "行旅磨锋(4)+古木之谕+新生，70/30分3331537；提供21%减防与治疗"
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "heroId": "108002",
+          "heroName": "璐璐卡",
+          "grade": 0,
+          "weaponId": "1469211",
+          "weaponName": "潮汐圣典",
+          "setId": "13",
+          "setName": "摧锋",
+          "armorSlotIds": [
+            "1463311",
+            "1463411",
+            "1463511",
+            "1463811"
+          ],
+          "soulId": "10032",
+          "soulName": "唤灵",
+          "supportStatsSummary": {
+            "atkTotal": 1768,
+            "defTotal": 396,
+            "defBlack": 396,
+            "hpBlack": 11515,
+            "ovlBlack": 238
+          },
+          "substitutes": [
+            {
+              "rank": 1,
+              "heroId": "107003",
+              "heroName": "阿比",
+              "retainPct": 71.59,
+              "marksClosed": true,
+              "reason": "摧锋(4)+潮汐圣典+热火朝天，70/30分2837928；可稳定补足水印记维持闭环"
+            },
+            {
+              "rank": 2,
+              "heroId": "111001",
+              "heroName": "法兰塔",
+              "retainPct": 69.93,
+              "marksClosed": false,
+              "reason": "摧锋(4)+云啸风吟+热火朝天，70/30分2772057；⚠️印记未闭环（缺1水/光印记），需靠水/光奇波或长轴补印"
+            },
+            {
+              "rank": 3,
+              "heroId": "199003",
+              "heroName": "诺诺",
+              "retainPct": 69.71,
+              "marksClosed": false,
+              "reason": "4★：摧锋(4)+峰折川断+热火朝天，70/30分2763438；⚠️缺1水/光印记"
+            },
+            {
+              "rank": 4,
+              "heroId": "112001",
+              "heroName": "姬瑟贝露",
+              "retainPct": 69.38,
+              "marksClosed": false,
+              "reason": "摧锋(4)+迅霆断岳+彻底清理！，70/30分2750232；⚠️缺1水/光印记"
+            },
+            {
+              "rank": 5,
+              "heroId": "199001",
+              "heroName": "星临者（女）",
+              "retainPct": 67.06,
+              "marksClosed": true,
+              "reason": "4★：摧锋(4)+无瑕重刃+热火朝天，70/30分2658225；可借助印记机制完成闭环（男版199002同分同保留率）"
+            }
+          ]
+        }
+      ],
+      "markClosure": {
+        "fullyClosed": true,
+        "genPool": {
+          "冰": 3,
+          "暗": 2,
+          "水": 1
+        },
+        "markDetails": {
+          "水或光": {
+            "needed": 1,
+            "supplied": 1,
+            "closed": true
+          }
+        }
+      },
+      "metrics": {
+        "expNormal": 3049421.33,
+        "expBroken": 6098834.47,
+        "dpsNormal": 254118.44,
+        "dpsBroken": 508236.21,
+        "score7030": 3964245.28
+      },
+      "star4MaxGradeNotes": "全4★6弦组合无一反超0弦兰香子+璐璐卡。最优4★满弦为璐璐卡(0弦)+艾妮丝(4★6弦)，70/30分由3245560升至3754006(+15.67%，距最佳仅-5.30%，反超0弦阿比+璐璐卡3648791)；其次璐璐卡+诺诺(6弦)3740533(+9.33%，-5.64%)、璐璐卡+星临者女/男(6弦)3686183(+13.16%，-7.01%)。",
+      "specialMechanicsNotes": "夏儿109002_main自身仅产1水+1光印记，需要队友补1枚水或光印记凑齐同色2枚解锁投枪+630%倍率；璐璐卡恰好稳定产出1枚水印记完成闭环。在最佳队中10071羽夜的思念(3963971)与10237碧水激浪(3964245)几乎持平，可按精炼/库存平替；10021修行中因夏儿无地伤已严格隔离。"
+    }
+  }
+}
